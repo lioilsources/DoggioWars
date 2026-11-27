@@ -101,6 +101,16 @@ You can change the interaction style in Settings → Touchscreen.
 see [GAMEPAD.md](https://github.com/lioilsources/DoggioWars/blob/main/GAMEPAD.md) for setup, the button map and
 troubleshooting (in Czech).
 
+## Multiplayer and Capture the Flag
+
+Play together on a LAN or over the internet — red and blue teams, no
+friendly fire, teammate markers, `/who`, `/fly <teammate>` and quick
+messages `/q`. **Capture the Flag** (`/ctf start`): each team's flag sits
+in a vault inside its island; shoot a tunnel in, bring the enemy flag to
+your pad. Submarines build armor plates, a shield generator, balloon mines
+and flak turrets (`/build`). Hosting, rules and scoring:
+[MULTIPLAYER.md](https://github.com/lioilsources/DoggioWars/blob/main/MULTIPLAYER.md) (in Czech).
+
 ## Chat commands
 
 | Command | Effect |

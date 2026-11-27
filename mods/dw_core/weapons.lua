@@ -101,13 +101,16 @@ minetest.register_entity(":doggiowars:debris", {
 
 -- Content ID cache: kapaliny rána nechává být, sypké (písek, popel) se po
 -- podkopání sesypou, přichycené (kytky, tráva) nad dírou shoří s ní
-local cid_liquid, cid_falling, cid_attached
+local cid_liquid, cid_falling, cid_attached, cid_fort
 
 local function build_cid_cache()
-    cid_liquid, cid_falling, cid_attached = {}, {}, {}
+    cid_liquid, cid_falling, cid_attached, cid_fort = {}, {}, {}, {}
     for name, def in pairs(minetest.registered_nodes) do
         local cid = minetest.get_content_id(name)
         local g = def.groups or {}
+        -- opevnění (fortify.lua) a trezor vlajky (ctf.lua) se nevrtají —
+        -- plát se ničí zásahy, ne tunelem
+        if (g.dw_fort or 0) > 0 then cid_fort[cid] = true end
         if def.liquidtype and def.liquidtype ~= "none" then
             cid_liquid[cid] = true
         end
@@ -165,7 +168,7 @@ local function carve_capsule(a, b, radius)
                 if ex * ex + ey * ey + ez * ez <= r2 then
                     local cid = data[vi]
                     if cid ~= c_air and cid ~= c_ignore and cid ~= c_beam
-                            and not cid_liquid[cid] then
+                            and not cid_liquid[cid] and not cid_fort[cid] then
                         if cid_liquid[data[vi - 1]] or cid_liquid[data[vi + 1]]
                                 or cid_liquid[data[vi - ys]] or cid_liquid[data[vi + ys]]
                                 or cid_liquid[data[vi - zs]] or cid_liquid[data[vi + zs]] then
@@ -326,15 +329,36 @@ end
 -- Kulový kráter (zničená stíhačka, zásah letadla). material přebije
 -- zvuk terénu — "metal" pro zásah stíhačky.
 function doggiowars.explode_voxels(pos, radius, material)
-    local removed = carve_capsule(pos, pos, radius)
+    local removed = {}
+    if not (doggiowars.is_shielded and doggiowars.is_shielded(pos)) then
+        removed = carve_capsule(pos, pos, radius)
+    end
     spawn_debris(removed, pos, 3 + math.floor(radius * 2))
     fire_burst(pos)
     impact_sound(pos, material or dominant_material(removed),
         math.min(1, 0.5 + radius * 0.1))
 end
 
+-- Štít (fortify.lua): rána do chráněné oblasti jen zajiskří
+local function shield_spark(pos)
+    minetest.add_particlespawner({
+        amount = 20, time = 0.2,
+        minpos = vector.subtract(pos, 0.3), maxpos = vector.add(pos, 0.3),
+        minvel = {x = -6, y = -6, z = -6}, maxvel = {x = 6, y = 6, z = 6},
+        minexptime = 0.2, maxexptime = 0.5, minsize = 1, maxsize = 2.5,
+        texture = "doggiowars_particle_engine.png^[colorize:#5ecbff:200",
+        glow = 14,
+    })
+    impact_sound(pos, "metal", 0.6)
+end
+doggiowars.shield_spark = shield_spark
+
 -- Průstřel terénem ve směru dir (jednotkový vektor)
 function doggiowars.bore_tunnel(pos, dir, radius, length)
+    if doggiowars.is_shielded and doggiowars.is_shielded(pos) then
+        shield_spark(pos)
+        return
+    end
     local a = vector.subtract(pos, vector.multiply(dir, TUNNEL_BACKSET))
     local b = vector.add(pos, vector.multiply(dir, length))
     local removed = carve_capsule(a, b, radius)
@@ -383,6 +407,18 @@ minetest.register_entity(":doggiowars:bullet", {
                 if col.type == "node" then
                     -- směr z výstřelu: rychlost po kolizi už je vynulovaná
                     local dir = self._dir
+                    -- zásah opevnění: plát ubere život, tunel se nevrtá
+                    local npos = col.node_pos
+                    local nname = npos and minetest.get_node(npos).name
+                    local ndef = nname and minetest.registered_nodes[nname]
+                    if ndef and ndef.groups and (ndef.groups.dw_fort or 0) > 0 then
+                        if ndef._dw_on_bullet then
+                            ndef._dw_on_bullet(npos, self._shooter_name)
+                        end
+                        shield_spark(pos)
+                        self.object:remove()
+                        return
+                    end
                     if dir then
                         doggiowars.bore_tunnel(pos, dir, TUNNEL_RADIUS, TUNNEL_LENGTH)
                     else
@@ -394,23 +430,46 @@ minetest.register_entity(":doggiowars:bullet", {
             end
         end
 
-        -- Entity collision via proximity (fighter has collide_with_objects=false)
-        local objects = minetest.get_objects_inside_radius(pos, ENTITY_HIT_RADIUS)
-        for _, obj in ipairs(objects) do
-            if obj ~= self.object then
-                local ent = obj:get_luaentity()
-                if ent and ent.name == "doggiowars:fighter"
-                        and ent.hp and ent.hp > 0 and not ent.is_dead then
-                    -- Don't hit the shooter's own plane
-                    local is_own = self._shooter_name ~= nil
-                        and ent.pilot_name == self._shooter_name
-                    if not is_own then
-                        ent:damage_fighter(BULLET_DAMAGE)
-                        doggiowars.explode_voxels(pos, EXPLODE_RADIUS_HIT, "metal")
-                        self.object:remove()
-                        return
-                    end
+        -- Zásah entity po CELÉ dráze od minulého kroku. Kulka letí 120 m/s
+        -- a dedikovaný server krokuje po ~0,05–0,09 s, takže by kontrola
+        -- jen kolem aktuální pozice (1,5 m) cíl často přeskočila.
+        local prev = self._prev or pos
+        self._prev = pos
+        local function try_hit(obj, at)
+            if obj == self.object then return false end
+            local ent = obj:get_luaentity()
+            if not ent then return false end
+            if ent.name == "doggiowars:fighter"
+                    and ent.hp and ent.hp > 0 and not ent.is_dead then
+                -- vlastní stíhačka a spoluhráči (teams.lua) zásah nedostanou
+                if self._shooter_name and ent.pilot_name == self._shooter_name then
+                    return false
                 end
+                if doggiowars.can_damage and not doggiowars.can_damage(
+                        self._shooter_name, ent.pilot_name) then
+                    return false
+                end
+                ent:damage_fighter(BULLET_DAMAGE, false, self._shooter_name)
+                doggiowars.explode_voxels(at, EXPLODE_RADIUS_HIT, "metal")
+                return true
+            end
+            -- miny, flak věže (fortify.lua)
+            if ent._dw_on_bullet then
+                return ent:_dw_on_bullet(self._shooter_name, at)
+            end
+            return false
+        end
+        for pointed in minetest.raycast(prev, pos, true, false) do
+            if pointed.type == "object" and try_hit(pointed.ref,
+                    pointed.intersection_point or pos) then
+                self.object:remove()
+                return
+            end
+        end
+        for _, obj in ipairs(minetest.get_objects_inside_radius(pos, ENTITY_HIT_RADIUS)) do
+            if try_hit(obj, pos) then
+                self.object:remove()
+                return
             end
         end
 
@@ -430,6 +489,22 @@ minetest.register_entity(":doggiowars:bullet", {
 ---------------------------------------------------------------------------
 -- Shoot function — called from vehicle.lua on_step
 ---------------------------------------------------------------------------
+
+-- Holá střela z bodu ve směru (flak věž ve fortify.lua). shooter = jméno,
+-- komu se zásah připíše (a podle jehož týmu se nestřílí do vlastních).
+function doggiowars.fire_bullet(from, dir, shooter, speed)
+    local bullet = minetest.add_entity(from, "doggiowars:bullet")
+    if not bullet then return end
+    local vel = vector.multiply(vector.normalize(dir), speed or BULLET_SPEED)
+    bullet:set_velocity(vel)
+    local ent = bullet:get_luaentity()
+    if ent then
+        ent._shooter_name = shooter
+        ent._dir = vector.normalize(vel)
+        ent._prev = from
+    end
+    return bullet
+end
 
 function doggiowars.shoot_bullet(fighter_self)
     local pos = fighter_self.object:get_pos()
@@ -479,6 +554,7 @@ function doggiowars.shoot_bullet(fighter_self)
     if ent then
         ent._shooter_name = fighter_self.pilot_name
         ent._dir = vector.normalize(vel)
+        ent._prev = muzzle
     end
 
     -- Muzzle flash (malý — je přímo před first-person kamerou)

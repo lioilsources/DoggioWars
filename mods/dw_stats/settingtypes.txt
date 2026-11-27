@@ -1,0 +1,11 @@
+# Supabase project URL, e.g. https://abcd.supabase.co (server only)
+dw_stats_url (Supabase URL) string
+
+# Supabase anon (public) key
+dw_stats_key (Supabase anon key) string
+
+# Shared secret checked by the submit functions in tools/supabase/schema.sql
+dw_stats_secret (Stats secret) string
+
+# Discord webhook URL for "people are flying" / match results
+dw_discord_webhook (Discord webhook) string

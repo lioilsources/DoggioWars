@@ -52,6 +52,9 @@ dofile(MP .. "/music.lua")      -- Témata ostrovů + smyčky bytostí
 dofile(MP .. "/map.lua")        -- Celoobrazovková mapa světa (Z / /map)
 dofile(MP .. "/race.lua")       -- Chrtí závod: trať, tunely, checkpointy
 dofile(MP .. "/sky.lua")        -- Sky, clouds, fog
+dofile(MP .. "/teams.lua")      -- Týmy, značky spoluhráčů, /q, /who, /fly
+dofile(MP .. "/fortify.lua")    -- Opevnění z ponorky: plát, štít, mina, flak
+dofile(MP .. "/ctf.lua")        -- Capture The Flag
 
 -- Gamepad se zapíná deklarativně přes minetest.conf HRY (enable_joysticks,
 -- joystick_deadzone) — hra smí posouvat výchozí hodnoty nastavení, takže

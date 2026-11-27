@@ -7,10 +7,16 @@
 
 local S = minetest.get_translator("dw_core")
 
-doggiowars.VERSION = "2.5.2"
+doggiowars.VERSION = "2.6.0"
 
 -- Nejnovější první. Texty jsou anglicky (zdrojový jazyk), čeština v locale.
 local CHANGES = {
+    {"2.6.0", {
+        S("Multiplayer: red and blue teams, no friendly fire, teammate markers, /who, /fly, quick messages /q."),
+        S("Capture the Flag (/ctf rules): flags in vaults inside the islands, scoring, wave respawn."),
+        S("Submarines build fortifications: armor plates, shield generator, balloon mines, flak (/build)."),
+        S("Touch: the hotbar is visible, tap a slot to switch fighter and submarine."),
+    }},
     {"2.5.2", {
         S("Touchscreen: dedicated shoot and boost buttons that aim at the crosshair."),
         S("Touch players get a controls hint instead of the gamepad one."),

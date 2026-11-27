@@ -8,3 +8,4 @@ play.sh export-ignore
 # tools/ deliberately SHIPS: LICENSE cites tools/gen_textures.py as the
 # provenance of every dwn_*.png texture, so recipients must be able to
 # re-run it and check the claim themselves.
+host.sh export-ignore

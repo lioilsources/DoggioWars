@@ -3,3 +3,13 @@ dw_music_volume (Island music volume) float 0.6 0 1
 
 # Volume of creature loops (dragons, whale, jellyfish, ...)
 dw_creature_volume (Creature sound volume) float 0.8 0 1
+
+# Multiplayer: teammates can hurt each other (off = they cannot)
+dw_friendly_fire (Friendly fire) enum off off,on
+
+# Capture the Flag starts by itself when enough pilots are online
+# (meant for an always-on server)
+dw_ctf_autostart (Auto-start Capture the Flag) bool false
+
+# How many pilots an auto-started match needs
+dw_ctf_min_players (Pilots needed for auto-start) int 4 2 32

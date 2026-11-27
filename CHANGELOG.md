@@ -3,6 +3,29 @@
 The version you have installed is shown in chat when you join a game, and
 any time with `/version`. Older releases: https://github.com/lioilsources/DoggioWars/releases
 
+## v2.6.0
+
+- Multiplayer: red and blue teams (joining puts you in the smaller one),
+  no friendly fire (`dw_friendly_fire`), teammates shown with name and
+  distance and on the map, kills credited to the shooter.
+- Meeting people: `/who`, `/fly <teammate>`, quick messages `/q` (buttons,
+  shown to each player in their own language).
+- Capture the Flag (`/ctf start`, `/ctf rules`): each team's flag sits in
+  a vault inside its island, bring the enemy flag to your pad, carriers are
+  slower and cannot boost, a submarine hands the flag to a teammate's
+  fighter, wave respawn at base, 15 minutes or 3 flags, scoring. Every
+  match uses the next pair of islands. Optional auto-start on a server.
+- Fortifications built from the submarine with the place button (`/build`):
+  armor plate, shield generator, balloon mine, flak turret, paid with team
+  scrap.
+- Bullets check hits along their whole path, so fast targets are no longer
+  skipped between server steps.
+- `host.sh` runs a dedicated server; `MULTIPLAYER.md` explains LAN and
+  internet hosting. Optional `dw_stats` mod reports results to Supabase and
+  Discord.
+- Touch: the hotbar is visible again so a slot tap switches fighter and
+  submarine (the v2.5.2 hint promised it, but the hotbar was hidden).
+
 ## v2.5.2
 
 - Touchscreen (Android): the game switches Luanti to *Buttons with

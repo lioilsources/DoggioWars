@@ -14,6 +14,9 @@
 
 local hud = doggiowars.hud
 
+-- fn(viewer) → {{pos, color, size}, ...}; registrují teams.lua a ctf.lua
+doggiowars.map_dot_sources = doggiowars.map_dot_sources or {}
+
 local RANGE    = 1400            -- m od hráče k okraji mapy
 local HALF_PX  = 350             -- px od středu k okraji (drží se v 1080p)
 local PXM      = HALF_PX / RANGE -- px na metr
@@ -21,7 +24,7 @@ local CELLS    = 4               -- okolí buněk (4×340 ≈ RANGE)
 local RECENTER = 150             -- m posunu hráče → přepočet ostrovů
 local UPDATE   = 0.2             -- s mezi překreslením živých teček
 local MAX_ISL  = 90
-local MAX_MON  = 24
+local MAX_MON  = 40
 local OFFSCREEN = {x = 0, y = 99999}
 
 local DOT = "doggiowars_map_dot.png"
@@ -144,6 +147,13 @@ local function update_live(player, st, px, pz, ppos)
             scale = {x = size / 16, y = size / 16},
             text = DOT .. "^[colorize:" .. color .. ":255",
         })
+    end
+    -- spoluhráči, vlajky, opevnění (teams.lua, ctf.lua) — před monstry,
+    -- ať jim pool teček nedojde
+    for _, src in ipairs(doggiowars.map_dot_sources) do
+        for _, d in ipairs(src(player)) do
+            dot(d.pos, d.color, d.size or 8)
+        end
     end
     for _, grp in pairs(doggiowars.monster_groups or {}) do
         for _, o in ipairs(grp.objs) do

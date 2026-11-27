@@ -87,6 +87,16 @@ function doggiowars.get_player_fighter(player)
     return nil
 end
 
+doggiowars.mount_hooks = doggiowars.mount_hooks or {}
+
+-- Dotykový klient? Informace o okně chodí až chvíli po připojení, do té
+-- doby false.
+function doggiowars.is_touch(player)
+    local info = player and minetest.get_player_window_information(
+        player:get_player_name())
+    return info and info.touch_controls or false
+end
+
 -- yaw (nepovinný) = kterým směrem má stíhačka po nasazení koukat; spawnovací
 -- funkce ho vracejí tak, aby hráč měl ostrov před sebou
 function doggiowars.mount_player(player, pos, yaw)
@@ -120,12 +130,16 @@ function doggiowars.mount_player(player, pos, yaw)
     end
     player:set_physics_override({speed = 0, jump = 0, gravity = 0})
     player:set_fov(0)
+    -- Lišta je ve stíhačce skrytá — kromě dotyku: tam je klepnutí na slot
+    -- jediný způsob, jak přepnout režim (R1/L1 ani kolečko tam nejsou)
     player:hud_set_flags({
-        hotbar = false, wielditem = false, healthbar = false,
-        breathbar = false, crosshair = true,
+        hotbar = doggiowars.is_touch(player), wielditem = false,
+        healthbar = false, breathbar = false, crosshair = true,
     })
     doggiowars.hud.init(player)
     respawn_pending[name] = nil
+    -- teams.lua (barva trupu), ctf.lua (ochrana po spawnu) ...
+    for _, fn in ipairs(doggiowars.mount_hooks) do fn(player, obj, self) end
     return obj
 end
 
@@ -144,6 +158,9 @@ function doggiowars.dismount_player(player)
         breathbar = true, crosshair = true,
     })
 end
+
+-- fn(victim_name, killer_name_or_nil, pos) — teams.lua, ctf.lua, dw_stats
+doggiowars.kill_hooks = doggiowars.kill_hooks or {}
 
 ---------------------------------------------------------------------------
 -- Fighter entity definition
@@ -290,8 +307,14 @@ minetest.register_entity(":doggiowars:fighter", {
             v.x = v.x + math.max(-astep, math.min(astep, tvx - v.x))
             v.y = v.y + math.max(-astep, math.min(astep, tvy - v.y))
             v.z = v.z + math.max(-astep, math.min(astep, tvz - v.z))
-            self.sub_vel = v
             self.speed = math.sqrt(v.x * v.x + v.y * v.y + v.z * v.z)
+            local cap = self.speed_cap and self.speed_cap * C.SUB_SPEED / C.SPEED_MAX
+            if cap and self.speed > cap then
+                local k = cap / self.speed
+                v.x, v.y, v.z = v.x * k, v.y * k, v.z * k
+                self.speed = cap
+            end
+            self.sub_vel = v
 
             rot.x = -self.pitch
             rot.z = self.roll
@@ -424,6 +447,12 @@ minetest.register_entity(":doggiowars:fighter", {
             rot.z = self.roll
             self.object:set_rotation(rot)
 
+            -- Nosič vlajky (ctf.lua) letí pomaleji a bez boostu
+            if self.speed_cap and self.speed > self.speed_cap then
+                self.speed = self.speed_cap
+                self.boost_time = 0
+            end
+
             -- Velocity from direction + speed
             local dir = minetest.yaw_to_dir(rot.y + math.pi)
             vel = {
@@ -433,7 +462,9 @@ minetest.register_entity(":doggiowars:fighter", {
             }
             self.object:set_velocity(vel)
 
-            doggiowars.tricks.check_triggers(self, events, pilot)
+            if not self.no_tricks then
+                doggiowars.tricks.check_triggers(self, events, pilot)
+            end
         end
 
         -- Tady bývala náhrada náklonu: kamera se posouvala do strany podle
@@ -497,11 +528,16 @@ minetest.register_entity(":doggiowars:fighter", {
         end
     end,
 
-    damage_fighter = function(self, amount, bypass_iframes)
+    -- attacker = jméno střelce (nepovinné) — pro připsání sestřelu
+    damage_fighter = function(self, amount, bypass_iframes, attacker)
         if self.is_dead then return end
         -- Barrel roll dává krátkou nesmrtelnost vůči střelám (náraz
         -- do terénu ale bolí vždy)
         if not bypass_iframes and (self.iframes or 0) > 0 then return end
+        if attacker and attacker ~= self.pilot_name then
+            self.last_attacker = attacker
+            self.last_attacker_t = minetest.get_us_time() / 1e6
+        end
         self.hp = math.max(0, (self.hp or 100) - amount)
         if self.hp <= 0 then
             self:die()
@@ -536,16 +572,35 @@ minetest.register_entity(":doggiowars:fighter", {
             if doggiowars.race_on_pilot_died then
                 doggiowars.race_on_pilot_died(pilot_name)
             end
+            -- Sestřel se připíše tomu, kdo zasáhl v posledních 10 s
+            -- (i když stíhačku nakonec dorazil náraz do skály)
+            local killer = self.last_attacker
+            if killer and minetest.get_us_time() / 1e6
+                    - (self.last_attacker_t or 0) > 10 then
+                killer = nil
+            end
+            for _, fn in ipairs(doggiowars.kill_hooks) do
+                fn(pilot_name, killer, pos)
+            end
             respawn_pending[pilot_name] = true
-            minetest.chat_send_player(pilot_name,
-                "Fighter destroyed! Respawning...")
-            minetest.after(3, function()
+            -- CTF respawnuje ve vlnách na základně; jinak 3 s u ostrova
+            local delay = 3
+            local custom = doggiowars.respawn_hook
+                and doggiowars.respawn_hook(pilot_name)
+            if custom then delay = custom.delay end
+            minetest.chat_send_player(pilot_name, S("Fighter destroyed! "
+                .. "Respawning in @1 s...", math.ceil(delay)))
+            minetest.after(delay, function()
                 respawn_pending[pilot_name] = nil
                 local p = minetest.get_player_by_name(pilot_name)
                 if not p then return end
                 local ppos = p:get_pos()
                 local sp, yaw
-                if doggiowars.spawn_pos_near then
+                local c2 = doggiowars.respawn_hook
+                    and doggiowars.respawn_hook(pilot_name)
+                if c2 and c2.pos then
+                    sp, yaw = c2.pos, c2.yaw
+                elseif doggiowars.spawn_pos_near then
                     sp, yaw = doggiowars.spawn_pos_near(ppos.x, ppos.z)
                 else
                     sp = {x = ppos.x, y = C.SPAWN_HEIGHT, z = ppos.z}
@@ -678,6 +733,8 @@ local function fly_player_to(player, sp, yaw)
     end
 end
 
+doggiowars.fly_player_to = fly_player_to
+
 -- Aliasy pro /island <biome> — plné názvy biomů (glacial, volcanic, desert,
 -- jungle, savanna, swamp, crystal, verdant, atoll, barren, ashen, mycelial)
 -- fungují přímo, tohle jsou intuitivní zkratky
@@ -795,8 +852,14 @@ minetest.register_chatcommand("gp", {
 })
 
 -- Přepne řídicí režim; vrací hlášku pro hráče. Volá /mode i R1/L1.
+-- Druhá návratová hodnota: true, když se režim opravdu přepnul (CTF ho
+-- mimo základnu zamyká přes doggiowars.mode_switch_check).
 function doggiowars.set_mode(name, new)
     new = new or (doggiowars.get_mode(name) == "sub" and "fighter" or "sub")
+    if new ~= doggiowars.get_mode(name) and doggiowars.mode_switch_check then
+        local ok, why = doggiowars.mode_switch_check(name, new)
+        if not ok then return why, false end
+    end
     doggiowars.mode[name] = new
     local p = minetest.get_player_by_name(name)
     local f = p and doggiowars.get_player_fighter(p)
@@ -813,9 +876,9 @@ function doggiowars.set_mode(name, new)
     end
     if new == "sub" then
         return S("SUBMARINE: left stick = thrust/strafe, look = "
-            .. "heading, X = up, O = down. Tricks and boost are off.")
+            .. "heading, X = up, O = down. Tricks and boost are off."), true
     end
-    return S("FIGHTER: classic flight controls.")
+    return S("FIGHTER: classic flight controls."), true
 end
 
 minetest.register_chatcommand("mode", {
@@ -854,9 +917,9 @@ minetest.register_globalstep(function(dtime)
         if last and idx ~= last and doggiowars.get_player_fighter(player)
                 and now - (mode_lock[name] or 0) > 0.4 then
             mode_lock[name] = now
-            local msg = doggiowars.set_mode(name)
+            local msg, changed = doggiowars.set_mode(name)
             local sub = doggiowars.get_mode(name) == "sub"
-            if doggiowars.hud and doggiowars.hud.flash then
+            if changed and doggiowars.hud and doggiowars.hud.flash then
                 doggiowars.hud.flash(player, sub and S("SUBMARINE") or S("FIGHTER"),
                     sub and 0x5ECBFF or 0xFFD75E)
             end
