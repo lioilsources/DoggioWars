@@ -126,3 +126,4 @@ obojí čitelné anon klíčem, takže jde rovnou zobrazit na webu.
 | `dw_friendly_fire` | `off` | spoluhráči se navzájem nezraní |
 | `dw_ctf_autostart` | `false` | CTF se spustí samo (host.sh: `CTF=1`) |
 | `dw_ctf_min_players` | `4` | kolik hráčů potřebuje automatický start |
+| `active_block_range` | `8` (Docker `6`) | dosah simulace kolem hráče v blocích; host.sh/compose: `ACTIVE_RANGE`. Hra sama má 20 — na slabém CPU laguje |

@@ -14,6 +14,7 @@
 #
 # Proměnné: WORLD, PORT, NAME (jméno serveru), MOTD, MAX_USERS, ANNOUNCE,
 #           CTF, MIN_PLAYERS, ADMIN (jméno hráče s právy serveru),
+#           ACTIVE_RANGE (dosah simulace v blocích, výchozí 8),
 #           STATS_URL / STATS_KEY / STATS_SECRET / DISCORD_WEBHOOK (volitelně, viz
 #           mods/dw_stats/README.md — klíče nikdy do gitu)
 #
@@ -41,6 +42,9 @@ ANNOUNCE="${ANNOUNCE:-0}"
 CTF="${CTF:-0}"
 MIN_PLAYERS="${MIN_PLAYERS:-4}"
 ADMIN="${ADMIN:-}"
+# Kolik bloků (16 m) kolem hráče server simuluje. Hra má 20 kvůli monstrům
+# v dálce — pro server s víc hráči je to moc (slabé CPU laguje).
+ACTIVE_RANGE="${ACTIVE_RANGE:-8}"
 
 case "$(uname)" in
   Darwin) WORLDS="${WORLDS:-$HOME/Library/Application Support/minetest/worlds}" ;;
@@ -77,6 +81,8 @@ default_game = doggiowars
 enable_damage = true
 creative_mode = false
 dedicated_server_step = 0.05
+active_block_range = $ACTIVE_RANGE
+active_object_send_range_blocks = $ACTIVE_RANGE
 # Bez hesla by si kdokoli z internetu zabral jakékoli jméno (i admina).
 disallow_empty_password = true
 dw_ctf_autostart = $(bool "$CTF")

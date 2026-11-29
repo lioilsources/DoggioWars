@@ -14,6 +14,7 @@
 #   HOST_PORT=30000     # port na hostiteli
 #   BIND=0.0.0.0        # na jaké adrese hostitele poslouchat
 #   MEM_LIMIT=2g        # strop paměti kontejneru (na 4 GB stroji 900m)
+#   ACTIVE_RANGE=6      # dosah simulace v blocích; víc = víc CPU
 
 services:
   doggiowars:
@@ -42,6 +43,8 @@ services:
       CTF: ${CTF:-0}
       MIN_PLAYERS: ${MIN_PLAYERS:-4}
       ADMIN: ${ADMIN:-}
+      # Slabé CPU (JODA: 2jádrový Celeron) — 20 z minetest.conf laguje.
+      ACTIVE_RANGE: ${ACTIVE_RANGE:-6}
       STATS_URL: ${STATS_URL:-}
       STATS_KEY: ${STATS_KEY:-}
       STATS_SECRET: ${STATS_SECRET:-}
