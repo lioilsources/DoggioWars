@@ -104,4 +104,9 @@ fi
 [ "$ANNOUNCE" = "1" ] && echo "Server se ohlásí do veřejného seznamu (Join Game → Public servers)."
 [ "$CTF" = "1" ] && echo "CTF se spustí samo od $MIN_PLAYERS hráčů; ručně: /ctf start"
 echo "Ukončení: Ctrl+C"
-exec "$LUANTI" --server --world "$W" --gameid doggiowars --config "$CONF" --port "$PORT"
+# luantiserver (Linux, Docker) je jen server a --server nezná; luanti (Mac) ho potřebuje.
+case "$LUANTI" in
+  *server) SERVER_FLAG= ;;
+  *)       SERVER_FLAG=--server ;;
+esac
+exec "$LUANTI" $SERVER_FLAG --world "$W" --gameid doggiowars --config "$CONF" --port "$PORT"
