@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/sh
 # Spustí DoggioWars jako server pro víc hráčů (LAN i internet).
 #
 #   ./host.sh                 # server na portu 30000, svět "DoggioServer"
@@ -16,7 +16,9 @@
 #           CTF, MIN_PLAYERS, ADMIN (jméno hráče s právy serveru),
 #           STATS_URL / STATS_KEY / STATS_SECRET / DISCORD_WEBHOOK (volitelně, viz
 #           mods/dw_stats/README.md — klíče nikdy do gitu)
-set -euo pipefail
+#
+# Čisté POSIX sh — stejný skript spouští i docker-compose.yml (Alpine bez bashe).
+set -eu
 
 LUANTI="${LUANTI:-}"
 if [ -z "$LUANTI" ]; then
@@ -29,7 +31,7 @@ if [ -z "$LUANTI" ]; then
 fi
 [ -x "$LUANTI" ] || { echo "Luanti nenalezen (nastav LUANTI=...)" >&2; exit 1; }
 
-REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(cd "$(dirname "$0")" && pwd)"
 WORLD="${WORLD:-DoggioServer}"
 PORT="${PORT:-30000}"
 NAME="${NAME:-DoggioWars}"
@@ -75,6 +77,8 @@ default_game = doggiowars
 enable_damage = true
 creative_mode = false
 dedicated_server_step = 0.05
+# Bez hesla by si kdokoli z internetu zabral jakékoli jméno (i admina).
+disallow_empty_password = true
 dw_ctf_autostart = $(bool "$CTF")
 dw_ctf_min_players = $MIN_PLAYERS
 EOT
@@ -89,8 +93,10 @@ if [ -n "${STATS_URL:-}${DISCORD_WEBHOOK:-}" ]; then
 fi
 
 echo "DoggioWars server: svět $WORLD, port UDP $PORT, větev $(git -C "$REPO" rev-parse --abbrev-ref HEAD 2>/dev/null || echo '?')"
-echo "Připojení ve stejné síti (Luanti → Join Game):"
-if command -v ipconfig >/dev/null 2>&1 && [ "$(uname)" = Darwin ]; then
+echo "Připojení (Luanti → Join Game; nový hráč si zvolí jméno a heslo):"
+if [ -n "${IN_DOCKER:-}" ]; then
+  echo "   adresa hostitele (např. joda přes Tailscale)  port ${HOST_PORT:-$PORT}"
+elif command -v ipconfig >/dev/null 2>&1 && [ "$(uname)" = Darwin ]; then
   for i in en0 en1 en2; do ip=$(ipconfig getifaddr $i 2>/dev/null || true); [ -n "$ip" ] && echo "   $ip  port $PORT"; done
 else
   hostname -I 2>/dev/null | tr ' ' '\n' | grep -v '^$' | sed "s/^/   /; s/\$/  port $PORT/" || true

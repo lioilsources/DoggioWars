@@ -9,3 +9,4 @@ play.sh export-ignore
 # provenance of every dwn_*.png texture, so recipients must be able to
 # re-run it and check the claim themselves.
 host.sh export-ignore
+docker-compose.yml export-ignore

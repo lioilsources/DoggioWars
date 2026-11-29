@@ -1,0 +1,57 @@
+# DoggioWars server v Dockeru (JODA nebo jiný Linux). Viz MULTIPLAYER.md.
+#
+#   docker compose up -d          # start (a po restartu stroje znovu sám)
+#   docker compose logs -f        # log serveru
+#   git pull && docker compose restart   # nová verze hry
+#
+# Nastavení přes soubor .env vedle tohoto souboru (je v .gitignore —
+# klíče nikdy do gitu), stejné proměnné jako host.sh:
+#   ADMIN=tvojejmeno
+#   CTF=1
+#   MIN_PLAYERS=4
+#   ANNOUNCE=1          # jen s přesměrovaným UDP portem na routeru
+#   STATS_URL=... STATS_KEY=... STATS_SECRET=... DISCORD_WEBHOOK=...
+#   HOST_PORT=30000     # port na hostiteli
+#   BIND=0.0.0.0        # na jaké adrese hostitele poslouchat
+
+services:
+  doggiowars:
+    # Stejná verze jako klienti, na kterých je hra odzkoušená.
+    image: ghcr.io/luanti-org/luanti:5.16.1
+    container_name: doggiowars
+    restart: unless-stopped
+    # Luanti při SIGTERM uloží svět — nechat mu na to čas.
+    stop_grace_period: 30s
+    mem_limit: 2g
+    # Obraz je Alpine bez bashe; host.sh je proto čisté sh.
+    entrypoint: ["/bin/sh", "/games/doggiowars_game/host.sh"]
+    command: []
+    environment:
+      LUANTI: /usr/local/bin/luantiserver
+      # Složka doggiowars_game → gameid doggiowars (Luanti utíná _game).
+      LUANTI_GAME_PATH: /games
+      MINETEST_GAME_PATH: /games
+      WORLDS: /var/lib/minetest/worlds
+      IN_DOCKER: "1"
+      PORT: "30000"
+      HOST_PORT: ${HOST_PORT:-30000}
+      NAME: ${NAME:-DoggioWars}
+      MAX_USERS: ${MAX_USERS:-16}
+      ANNOUNCE: ${ANNOUNCE:-0}
+      CTF: ${CTF:-0}
+      MIN_PLAYERS: ${MIN_PLAYERS:-4}
+      ADMIN: ${ADMIN:-}
+      STATS_URL: ${STATS_URL:-}
+      STATS_KEY: ${STATS_KEY:-}
+      STATS_SECRET: ${STATS_SECRET:-}
+      DISCORD_WEBHOOK: ${DISCORD_WEBHOOK:-}
+    ports:
+      - "${BIND:-0.0.0.0}:${HOST_PORT:-30000}:30000/udp"
+    volumes:
+      # Hra přímo z gitu, jen pro čtení — aktualizace = git pull + restart.
+      - .:/games/doggiowars_game:ro
+      # Svět, hráči a hesla; přežije restart i novou verzi obrazu.
+      - doggiowars-data:/var/lib/minetest
+
+volumes:
+  doggiowars-data:

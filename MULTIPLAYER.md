@@ -28,10 +28,26 @@ Vypíše adresu, na kterou se ostatní připojí. Svět serveru je zvlášť
   kde běží `./host.sh`; ostatní se připojí na tvou veřejnou IP.
 - **Veřejný seznam**: `ANNOUNCE=1 ./host.sh` (s přesměrovaným portem) —
   server se objeví v Join Game → veřejné servery.
-- **Server, který běží pořád**: libovolný stroj, co je zapnutý (domácí
-  stroj se zvuky, Raspberry Pi 5, bezplatná cloudová VM). Luanti server
-  na Linuxu: `apt install luanti-server` (nebo minetest-server), repo
-  naklonovat do `~/.minetest/games/doggiowars_game` a pustit `./host.sh`.
+- **Server, který běží pořád** (NAS, Raspberry Pi 5, bezplatná cloudová
+  VM) — nejlíp v Dockeru, viz níž.
+- Cloudflare Tunnel **nejde** — Luanti mluví UDP, tunel umí jen HTTP/TCP.
+
+Každý nový hráč si při prvním připojení zvolí jméno **a heslo** (server
+prázdné heslo nepustí, jinak by si kdokoli vzal tvoje admin jméno).
+
+### Docker (stálý server)
+
+```
+git clone https://github.com/lioilsources/DoggioWars.git doggiowars
+cd doggiowars && git checkout feature/coop
+echo "ADMIN=tvojejmeno" > .env      # další proměnné viz docker-compose.yml
+docker compose up -d
+```
+
+Oficiální obraz Luanti 5.16.1, hra se připojí přímo z gitu (jen pro
+čtení), svět je ve volume `doggiowars-data`, limit paměti 2 GB, po
+restartu stroje se server rozjede sám. Nová verze hry:
+`git pull && docker compose restart`. Log: `docker compose logs -f`.
 
 Ping nad ~80 ms je na stíhačce znát (řízení počítá server). Hrajte s
 lidmi ve stejném regionu.
