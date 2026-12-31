@@ -1,0 +1,91 @@
+# textdomain: dw_core
+# Bengali translation of DoggioWars. English is the source language.
+
+SCORE @1=স্কোর @1
+Gamepad: PS4/PS5 DualShock needs Settings -> Controls -> Gamepads -> Joystick type @= ps5. Xbox works on 'auto'. See GAMEPAD.md.=গেমপ্যাড: PS4/PS5 DualShock-এর জন্য সেটিংস -> নিয়ন্ত্রণ -> গেমপ্যাড -> জয়স্টিকের ধরন @= ps5 দরকার। Xbox 'auto'-তে চলে। GAMEPAD.md দেখুন।
+Toggle the fullscreen world map=পূর্ণ-স্ক্রিন বিশ্ব মানচিত্র চালু/বন্ধ করুন
+Player not found=খেলোয়াড় পাওয়া যায়নি
+Spore Block=স্পোর ব্লক
+Magma Block=ম্যাগমা ব্লক
+Ice Crystal=বরফের স্ফটিক
+Dead Stone=মৃত পাথর
+Embers=অঙ্গার
+Ash=ছাই
+Mud=কাদা
+Glowing Crystal=উজ্জ্বল স্ফটিক
+Basalt=ব্যাসল্ট
+Mossy Stone=শ্যাওলা-ধরা পাথর
+HARE WAITING — catch up!=খরগোশ অপেক্ষা করছে — ধরে ফেলুন!
+HARE AT THE FINISH — fly to it!=খরগোশ ফিনিশে — ওর কাছে উড়ে যান!
+SLALOM! Stay on the hare=স্লালম! খরগোশের পেছনে থাকুন
+HARE: BARREL ROLL! (double-tap A/D)=খরগোশ: ব্যারেল রোল! (A/D দুবার চাপুন)
+HARD TURN! S+A/D @= airbrake drift=তীক্ষ্ণ বাঁক! S+A/D @= এয়ারব্রেক ড্রিফট
+TUNNEL! Slow down (S) and fly clean=সুড়ঙ্গ! গতি কমান (S) আর নিখুঁত উড়ুন
+CLIMB + DIVE! Shift down for extra speed=আরোহণ + ডাইভ! বাড়তি গতির জন্য Shift নিচে
+FINISH — @1  |  SCORE @2=ফিনিশ — @1  |  স্কোর @2
+Race finished in @1! Checkpoints @2/@3, score @4.=দৌড় @1-এ শেষ! চেকপয়েন্ট @2/@3, স্কোর @4।
+Race failed — fighter destroyed.=দৌড় ব্যর্থ — যুদ্ধবিমান ধ্বংস।
+Greyhound race — chase the golden hare! /race stop cancels it=গ্রেহাউন্ড দৌড় — সোনালি খরগোশকে তাড়া করুন! /race stop দিয়ে বাতিল
+Race cancelled.=দৌড় বাতিল হয়েছে।
+No race is running.=কোনো দৌড় চলছে না।
+A race is already running — end it with /race stop.=একটি দৌড় ইতিমধ্যে চলছে — /race stop দিয়ে শেষ করুন।
+You are not in a fighter.=আপনি যুদ্ধবিমানে নেই।
+Could not spawn the hare.=খরগোশ তৈরি করা যায়নি।
+RACE! Follow the golden hare!=দৌড়! সোনালি খরগোশকে অনুসরণ করুন!
+Race started — follow the hare!=দৌড় শুরু — খরগোশকে অনুসরণ করুন!
+HARE @1 m  ·  CP @2/@3=খরগোশ @1 মি  ·  CP @2/@3
+Welcome to DoggioWars! You ARE the fighter — fly!=DoggioWars-এ স্বাগতম! আপনিই যুদ্ধবিমান — উড়ুন!
+Toggle the island radar (minimap)=দ্বীপ রাডার (মিনিম্যাপ) চালু/বন্ধ করুন
+Radar OFF.=রাডার বন্ধ।
+Radar ON.=রাডার চালু।
+BARREL ROLL!=ব্যারেল রোল!
+LOOPING!=লুপ!
+IMMELMANN!=ইমেলম্যান!
+BOOST!=বুস্ট!
+Fighter destroyed! Respawning...=যুদ্ধবিমান ধ্বংস! আবার আবির্ভূত হচ্ছে...
+Debug: respawn your fighter at your position=ডিবাগ: আপনার অবস্থানে যুদ্ধবিমান আবার তৈরি করুন
+Fighter respawned!=যুদ্ধবিমান আবার তৈরি হয়েছে!
+Fly to the nearest island; /island <biome> @= nearest of that biome=নিকটতম দ্বীপে উড়ে যান; /island <biome> @= ওই বায়োমের নিকটতম দ্বীপ
+Unknown biome '@1' (or none nearby). Biomes: @2=অজানা বায়োম '@1' (অথবা কাছে কোনোটি নেই)। বায়োম: @2
+@1 island at (@2, @3, @4), r@=@5, @6 blocks away - it is right in front of you. Give it a moment to generate.=@1 দ্বীপ (@2, @3, @4)-এ, r@=@5, @6 ব্লক দূরে — ঠিক আপনার সামনে। তৈরি হতে একটু সময় দিন।
+@1 island, r@=@2, was @3 blocks away - it is in front of you. Give it a moment to generate.=@1 দ্বীপ, r@=@2, @3 ব্লক দূরে ছিল — আপনার সামনে। তৈরি হতে একটু সময় দিন।
+Moving to island.=দ্বীপের দিকে যাচ্ছি।
+Fly above coordinates: /goto <x> <z> or /goto <x> <y> <z>=স্থানাঙ্কের উপরে উড়ুন: /goto <x> <z> অথবা /goto <x> <y> <z>
+Usage: /goto <x> <z> or /goto <x> <y> <z>=ব্যবহার: /goto <x> <z> অথবা /goto <x> <y> <z>
+Flying to (@1, @2, @3).=(@1, @2, @3)-এর দিকে উড়ছি।
+Fly to the home island at the world origin=বিশ্বের মূলবিন্দুতে নিজের দ্বীপে উড়ে যান
+Flying to the home island (0,0) - it will be in front of you.=নিজের দ্বীপে (0,0) উড়ছি — এটি আপনার সামনে থাকবে।
+Gamepad diagnostics: live view of sticks and pressed buttons=গেমপ্যাড পরীক্ষা: স্টিক ও চাপা বোতামের সরাসরি দৃশ্য
+Gamepad diagnostics ON — press buttons and move the sticks, and watch what lights up mid-screen.=গেমপ্যাড পরীক্ষা চালু — বোতাম চাপুন, স্টিক নাড়ুন আর দেখুন পর্দার মাঝে কী জ্বলে ওঠে।
+Gamepad diagnostics OFF.=গেমপ্যাড পরীক্ষা বন্ধ।
+Switch controls: fighter <-> submarine=নিয়ন্ত্রণ বদলান: যুদ্ধবিমান <-> ডুবোজাহাজ
+SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ডুবোজাহাজ: বাম স্টিক @= ধাক্কা/পাশে সরা, দৃষ্টি @= দিক, X @= উপরে, O @= নিচে। কসরত ও বুস্ট বন্ধ।
+FIGHTER: classic flight controls.=যুদ্ধবিমান: ক্লাসিক উড্ডয়ন নিয়ন্ত্রণ।
+CHECKPOINT @1/@2=চেকপয়েন্ট @1/@2
+
+# Headlight
+Toggle the fighter's headlight=যুদ্ধবিমানের হেডলাইট চালু/বন্ধ করুন
+Headlight on.=হেডলাইট চালু।
+Headlight off.=হেডলাইট বন্ধ।
+
+# Music
+Toggle island music=দ্বীপের সংগীত চালু/বন্ধ করুন
+Music on.=সংগীত চালু।
+Music off.=সংগীত বন্ধ।
+SUBMARINE=ডুবোজাহাজ
+FIGHTER=যুদ্ধবিমান
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=অ্যান্ড্রয়েডে স্পন হওয়ার ঠিক পরের ক্র্যাশ ঠিক করা হয়েছে (Invalid vector coordinate y)।
+Music: every island biome has its own theme, creatures have their own sounds.=সংগীত: প্রতিটি দ্বীপ বায়োমের নিজস্ব সুর আছে, প্রাণীদেরও নিজস্ব শব্দ আছে।
+Shot and impact sounds that depend on the material you hit.=আপনি যে উপাদানে আঘাত করেন তার উপর নির্ভর করে গুলি ও আঘাতের শব্দ।
+Shots bore tunnels; a headlight lights them (/headlight).=গুলি সুড়ঙ্গ খোঁড়ে; হেডলাইট সেগুলো আলোকিত করে (/headlight)।
+Bigger creatures, more of them, no longer flying through islands.=আরও বড় প্রাণী, সংখ্যায় বেশি, আর দ্বীপের ভেতর দিয়ে উড়ে যায় না।
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, মাউস হুইল) যুদ্ধবিমান ও ডুবোজাহাজের মধ্যে বদলায়।
+All changes: /version=সব পরিবর্তন: /version
+Show the game version and what changed=গেমের সংস্করণ ও কী বদলেছে দেখান
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=টাচ: বাঁ জয়স্টিক @= থ্রাস্ট ও ব্যাঙ্ক, টেনে সরানো @= লক্ষ্য, খোঁড়ার বোতাম @= গুলি (চেপে ধরুন), বসানোর বোতাম @= বুস্ট, লাফ/নিচু হওয়া @= উপর/নিচ, হটবারের ঘরে ট্যাপ @= যুদ্ধবিমান/ডুবোজাহাজ।
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=টাচস্ক্রিন: গুলি ও বুস্টের আলাদা বোতাম, যা ক্রসহেয়ারের দিকে লক্ষ্য করে।
+Touch players get a controls hint instead of the gamepad one.=টাচ খেলোয়াড়রা গেমপ্যাডের বদলে নিয়ন্ত্রণের ইঙ্গিত পান।

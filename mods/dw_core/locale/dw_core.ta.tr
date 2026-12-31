@@ -1,0 +1,91 @@
+# textdomain: dw_core
+# Tamil translation of DoggioWars. English is the source language.
+
+SCORE @1=புள்ளிகள் @1
+Gamepad: PS4/PS5 DualShock needs Settings -> Controls -> Gamepads -> Joystick type @= ps5. Xbox works on 'auto'. See GAMEPAD.md.=கேம்பேட்: PS4/PS5 DualShock-க்கு அமைப்புகள் -> கட்டுப்பாடுகள் -> கேம்பேட்கள் -> ஜாய்ஸ்டிக் வகை @= ps5 தேவை. Xbox 'auto'-வில் இயங்கும். GAMEPAD.md பார்க்கவும்.
+Toggle the fullscreen world map=முழுத்திரை உலக வரைபடத்தை இயக்கு/அணை
+Player not found=வீரர் கிடைக்கவில்லை
+Spore Block=வித்துத் தொகுதி
+Magma Block=மாக்மா தொகுதி
+Ice Crystal=பனிப் படிகம்
+Dead Stone=இறந்த கல்
+Embers=கனல்
+Ash=சாம்பல்
+Mud=சேறு
+Glowing Crystal=ஒளிரும் படிகம்
+Basalt=பசால்ட்
+Mossy Stone=பாசி படிந்த கல்
+HARE WAITING — catch up!=முயல் காத்திருக்கிறது — பிடியுங்கள்!
+HARE AT THE FINISH — fly to it!=முயல் இலக்கில் உள்ளது — அதனிடம் பறங்கள்!
+SLALOM! Stay on the hare=ஸ்லாலம்! முயலைப் பின்தொடருங்கள்
+HARE: BARREL ROLL! (double-tap A/D)=முயல்: பேரல் ரோல்! (A/D இருமுறை தட்டவும்)
+HARD TURN! S+A/D @= airbrake drift=கூர்மையான திருப்பம்! S+A/D @= காற்றுத் தடை டிரிஃப்ட்
+TUNNEL! Slow down (S) and fly clean=சுரங்கம்! வேகம் குறையுங்கள் (S), துல்லியமாகப் பறங்கள்
+CLIMB + DIVE! Shift down for extra speed=ஏற்றம் + பாய்ச்சல்! கூடுதல் வேகத்துக்கு Shift கீழே
+FINISH — @1  |  SCORE @2=இலக்கு — @1  |  புள்ளிகள் @2
+Race finished in @1! Checkpoints @2/@3, score @4.=பந்தயம் @1-இல் முடிந்தது! சோதனைப்புள்ளிகள் @2/@3, புள்ளிகள் @4.
+Race failed — fighter destroyed.=பந்தயம் தோல்வி — போர் விமானம் அழிந்தது.
+Greyhound race — chase the golden hare! /race stop cancels it=கிரேஹவுண்ட் பந்தயம் — தங்க முயலைத் துரத்துங்கள்! /race stop ரத்து செய்யும்
+Race cancelled.=பந்தயம் ரத்து செய்யப்பட்டது.
+No race is running.=எந்தப் பந்தயமும் நடக்கவில்லை.
+A race is already running — end it with /race stop.=ஏற்கனவே ஒரு பந்தயம் நடக்கிறது — /race stop மூலம் முடியுங்கள்.
+You are not in a fighter.=நீங்கள் போர் விமானத்தில் இல்லை.
+Could not spawn the hare.=முயலை உருவாக்க முடியவில்லை.
+RACE! Follow the golden hare!=பந்தயம்! தங்க முயலைப் பின்தொடருங்கள்!
+Race started — follow the hare!=பந்தயம் தொடங்கியது — முயலைப் பின்தொடருங்கள்!
+HARE @1 m  ·  CP @2/@3=முயல் @1 மீ  ·  CP @2/@3
+Welcome to DoggioWars! You ARE the fighter — fly!=DoggioWars-க்கு வரவேற்கிறோம்! நீங்களே போர் விமானம் — பறங்கள்!
+Toggle the island radar (minimap)=தீவு ரேடாரை (சிறு வரைபடம்) இயக்கு/அணை
+Radar OFF.=ரேடார் அணைப்பு.
+Radar ON.=ரேடார் இயக்கம்.
+BARREL ROLL!=பேரல் ரோல்!
+LOOPING!=லூப்!
+IMMELMANN!=இம்மெல்மான்!
+BOOST!=பூஸ்ட்!
+Fighter destroyed! Respawning...=போர் விமானம் அழிந்தது! மீண்டும் தோன்றுகிறது...
+Debug: respawn your fighter at your position=பிழைநீக்கம்: உங்கள் இடத்தில் போர் விமானத்தை மீண்டும் உருவாக்கு
+Fighter respawned!=போர் விமானம் மீண்டும் உருவானது!
+Fly to the nearest island; /island <biome> @= nearest of that biome=அருகிலுள்ள தீவுக்குப் பற; /island <biome> @= அந்த உயிர்மண்டலத்தின் அருகிலுள்ள தீவு
+Unknown biome '@1' (or none nearby). Biomes: @2=தெரியாத உயிர்மண்டலம் '@1' (அல்லது அருகில் இல்லை). உயிர்மண்டலங்கள்: @2
+@1 island at (@2, @3, @4), r@=@5, @6 blocks away - it is right in front of you. Give it a moment to generate.=@1 தீவு (@2, @3, @4)-இல், r@=@5, @6 தொகுதிகள் தொலைவில் — உங்கள் நேர் முன்னே உள்ளது. உருவாக சிறிது நேரம் கொடுங்கள்.
+@1 island, r@=@2, was @3 blocks away - it is in front of you. Give it a moment to generate.=@1 தீவு, r@=@2, @3 தொகுதிகள் தொலைவில் இருந்தது — உங்கள் முன்னே உள்ளது. உருவாக சிறிது நேரம் கொடுங்கள்.
+Moving to island.=தீவுக்குச் செல்கிறது.
+Fly above coordinates: /goto <x> <z> or /goto <x> <y> <z>=ஆயத்தொலைவுகளுக்கு மேலே பற: /goto <x> <z> அல்லது /goto <x> <y> <z>
+Usage: /goto <x> <z> or /goto <x> <y> <z>=பயன்பாடு: /goto <x> <z> அல்லது /goto <x> <y> <z>
+Flying to (@1, @2, @3).=(@1, @2, @3)-க்குப் பறக்கிறது.
+Fly to the home island at the world origin=உலகின் தொடக்கப் புள்ளியில் உள்ள இல்லத் தீவுக்குப் பற
+Flying to the home island (0,0) - it will be in front of you.=இல்லத் தீவுக்கு (0,0) பறக்கிறது — அது உங்கள் முன்னே இருக்கும்.
+Gamepad diagnostics: live view of sticks and pressed buttons=கேம்பேட் கண்டறிதல்: குச்சிகள் மற்றும் அழுத்திய பொத்தான்களின் நேரலைக் காட்சி
+Gamepad diagnostics ON — press buttons and move the sticks, and watch what lights up mid-screen.=கேம்பேட் கண்டறிதல் இயக்கம் — பொத்தான்களை அழுத்தி, குச்சிகளை நகர்த்தி, திரையின் நடுவில் எது ஒளிர்கிறது எனப் பாருங்கள்.
+Gamepad diagnostics OFF.=கேம்பேட் கண்டறிதல் அணைப்பு.
+Switch controls: fighter <-> submarine=கட்டுப்பாட்டை மாற்று: போர் விமானம் <-> நீர்மூழ்கி
+SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=நீர்மூழ்கி: இடது குச்சி @= உந்துதல்/பக்கவாட்டு நகர்வு, பார்வை @= திசை, X @= மேலே, O @= கீழே. சாகசங்களும் பூஸ்டும் அணைக்கப்பட்டுள்ளன.
+FIGHTER: classic flight controls.=போர் விமானம்: பாரம்பரிய பறப்புக் கட்டுப்பாடுகள்.
+CHECKPOINT @1/@2=சோதனைப்புள்ளி @1/@2
+
+# Headlight
+Toggle the fighter's headlight=போர் விமானத்தின் முகப்பு விளக்கை இயக்கு/அணை
+Headlight on.=முகப்பு விளக்கு இயக்கம்.
+Headlight off.=முகப்பு விளக்கு அணைப்பு.
+
+# Music
+Toggle island music=தீவு இசையை இயக்கு/அணை
+Music on.=இசை இயக்கம்.
+Music off.=இசை அணைப்பு.
+SUBMARINE=நீர்மூழ்கி
+FIGHTER=போர் விமானம்
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=ஸ்பான் ஆனவுடன் Android-இல் ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=இசை: ஒவ்வொரு தீவு உயிரியலுக்கும் தனி இசை உண்டு, உயிரினங்களுக்கும் தனி ஒலிகள் உண்டு.
+Shot and impact sounds that depend on the material you hit.=நீங்கள் தாக்கும் பொருளைப் பொறுத்து மாறும் சுடும் மற்றும் மோதல் ஒலிகள்.
+Shots bore tunnels; a headlight lights them (/headlight).=குண்டுகள் சுரங்கங்களைத் துளைக்கும்; முகப்பு விளக்கு அவற்றை ஒளிரச் செய்யும் (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=பெரிய உயிரினங்கள், அதிக எண்ணிக்கையில், இனி தீவுகளுக்குள் ஊடுருவிப் பறக்காது.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, மவுஸ் சக்கரம்) போர் விமானத்துக்கும் நீர்மூழ்கிக்கும் இடையே மாற்றும்.
+All changes: /version=அனைத்து மாற்றங்கள்: /version
+Show the game version and what changed=விளையாட்டின் பதிப்பையும் என்ன மாறியது என்பதையும் காட்டு
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=தொடுதல்: இடது ஜாய்ஸ்டிக் @= உந்துவிசை மற்றும் சாய்வு, இழுத்தல் @= குறிவைத்தல், தோண்டும் பொத்தான் @= சுடுதல் (பிடித்திருங்கள்), வைக்கும் பொத்தான் @= பூஸ்ட், தாவு/பதுங்கு @= மேல்/கீழ், ஹாட்பார் இடத்தைத் தட்டுதல் @= போர் விமானம்/நீர்மூழ்கி.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=தொடுதிரை: குறுக்குநூலை நோக்கிக் குறிவைக்கும் சுடுதல் மற்றும் பூஸ்டுக்கான தனிப் பொத்தான்கள்.
+Touch players get a controls hint instead of the gamepad one.=தொடு வீரர்களுக்கு கேம்பேட் குறிப்புக்குப் பதிலாக கட்டுப்பாட்டுக் குறிப்பு கிடைக்கும்.
