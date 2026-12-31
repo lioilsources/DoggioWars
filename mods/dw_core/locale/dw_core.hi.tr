@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=नियंत्रण बदलें:
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=पनडुब्बी: बायाँ स्टिक @= धक्का/बगल में खिसकना, नज़र @= दिशा, X @= ऊपर, O @= नीचे। करतब और बूस्ट बंद हैं।
 FIGHTER: classic flight controls.=लड़ाकू विमान: क्लासिक उड़ान नियंत्रण।
 CHECKPOINT @1/@2=चेकपॉइंट @1/@2
+
+# Headlight
+Toggle the fighter's headlight=लड़ाकू विमान की हेडलाइट चालू/बंद करें
+Headlight on.=हेडलाइट चालू।
+Headlight off.=हेडलाइट बंद।
+
+# Music
+Toggle island music=द्वीप का संगीत चालू/बंद करें
+Music on.=संगीत चालू।
+Music off.=संगीत बंद।
+SUBMARINE=पनडुब्बी
+FIGHTER=लड़ाकू विमान
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=स्पॉन के तुरंत बाद Android पर होने वाला क्रैश ठीक किया (Invalid vector coordinate y)।
+Music: every island biome has its own theme, creatures have their own sounds.=संगीत: हर द्वीप बायोम की अपनी धुन है और जीवों की अपनी आवाज़ें हैं।
+Shot and impact sounds that depend on the material you hit.=गोली और टकराव की आवाज़ें उस सामग्री पर निर्भर करती हैं जिससे आप टकराते हैं।
+Shots bore tunnels; a headlight lights them (/headlight).=गोलियाँ सुरंगें खोदती हैं; हेडलाइट उन्हें रोशन करती है (/headlight)।
+Bigger creatures, more of them, no longer flying through islands.=बड़े जीव, ज़्यादा संख्या में, और अब द्वीपों के आर-पार नहीं उड़ते।
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, माउस व्हील) लड़ाकू विमान और पनडुब्बी के बीच बदलते हैं।
+All changes: /version=सभी बदलाव: /version
+Show the game version and what changed=गेम का संस्करण और क्या बदला दिखाएँ
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=टच: बायाँ जॉयस्टिक @= थ्रस्ट और झुकाव, खींचना @= निशाना, खुदाई बटन @= गोली (दबाए रखें), रखने का बटन @= बूस्ट, कूद/झुकना @= ऊपर/नीचे, हॉटबार के खाने पर टैप @= लड़ाकू विमान/पनडुब्बी।
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=टचस्क्रीन: गोली और बूस्ट के अलग बटन, जो क्रॉसहेयर पर निशाना लगाते हैं।
+Touch players get a controls hint instead of the gamepad one.=टच खिलाड़ियों को गेमपैड के संकेत की जगह नियंत्रण संकेत मिलता है।

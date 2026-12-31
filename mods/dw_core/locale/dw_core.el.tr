@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Αλλαγή χειρισμού: μαχη
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ΥΠΟΒΡΥΧΙΟ: αριστερός μοχλός @= ώση/πλάγια κίνηση, βλέμμα @= πορεία, X @= πάνω, O @= κάτω. Ελιγμοί και boost απενεργοποιημένα.
 FIGHTER: classic flight controls.=ΜΑΧΗΤΙΚΟ: κλασικός χειρισμός πτήσης.
 CHECKPOINT @1/@2=ΣΗΜΕΙΟ ΕΛΕΓΧΟΥ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Εναλλαγή προβολέα του μαχητικού
+Headlight on.=Προβολέας αναμμένος.
+Headlight off.=Προβολέας σβηστός.
+
+# Music
+Toggle island music=Εναλλαγή μουσικής νησιών
+Music on.=Μουσική ενεργή.
+Music off.=Μουσική ανενεργή.
+SUBMARINE=ΥΠΟΒΡΥΧΙΟ
+FIGHTER=ΜΑΧΗΤΙΚΟ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Διορθώθηκε κατάρρευση στο Android αμέσως μετά το spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Μουσική: κάθε βιότοπος νησιού έχει το δικό του θέμα και τα πλάσματα τους δικούς τους ήχους.
+Shot and impact sounds that depend on the material you hit.=Ήχοι βολής και πρόσκρουσης που εξαρτώνται από το υλικό που χτυπάς.
+Shots bore tunnels; a headlight lights them (/headlight).=Οι βολές ανοίγουν τούνελ· ο προβολέας τα φωτίζει (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Μεγαλύτερα πλάσματα, περισσότερα, που δεν πετούν πια μέσα από τα νησιά.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, ροδέλα ποντικιού) εναλλάσσουν μαχητικό και υποβρύχιο.
+All changes: /version=Όλες οι αλλαγές: /version
+Show the game version and what changed=Εμφανίζει την έκδοση του παιχνιδιού και τι άλλαξε
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Αφή: αριστερό joystick @= ώθηση και κλίση, σύρσιμο @= στόχευση, κουμπί εξόρυξης @= βολή (κράτημα), κουμπί τοποθέτησης @= boost, άλμα/σκύψιμο @= πάνω/κάτω, πάτημα σε θέση της hotbar @= μαχητικό/υποβρύχιο.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Οθόνη αφής: ξεχωριστά κουμπιά βολής και boost που στοχεύουν στο σταυρόνημα.
+Touch players get a controls hint instead of the gamepad one.=Οι παίκτες αφής βλέπουν υπόδειξη χειρισμού αντί για αυτή του gamepad.

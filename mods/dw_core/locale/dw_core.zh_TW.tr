@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=切換操控：戰鬥機 <-> 潛艇
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=潛艇：左搖桿 @= 推進/平移，視線 @= 航向，X @= 上升，O @= 下降。特技和加速已關閉。
 FIGHTER: classic flight controls.=戰鬥機：經典飛行操控。
 CHECKPOINT @1/@2=檢查點 @1/@2
+
+# Headlight
+Toggle the fighter's headlight=切換戰鬥機的頭燈
+Headlight on.=頭燈已開啟。
+Headlight off.=頭燈已關閉。
+
+# Music
+Toggle island music=切換島嶼音樂
+Music on.=音樂已開啟。
+Music off.=音樂已關閉。
+SUBMARINE=潛艇
+FIGHTER=戰鬥機
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=修正了在 Android 上生成後立即當機的問題（Invalid vector coordinate y）。
+Music: every island biome has its own theme, creatures have their own sounds.=音樂：每個島嶼生態域都有自己的主題曲，生物也有各自的聲音。
+Shot and impact sounds that depend on the material you hit.=射擊和撞擊的聲音取決於你擊中的材質。
+Shots bore tunnels; a headlight lights them (/headlight).=子彈會打穿隧道，頭燈可以照亮隧道（/headlight）。
+Bigger creatures, more of them, no longer flying through islands.=生物更大、數量更多，不再穿過島嶼飛行。
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1（RB/LB、滑鼠滾輪）切換戰鬥機和潛艇。
+All changes: /version=所有更新內容：/version
+Show the game version and what changed=顯示遊戲版本和更新內容
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=觸控：左搖桿 @= 推力和傾斜，拖曳 @= 瞄準，挖掘按鈕 @= 射擊（按住），放置按鈕 @= 加速，跳躍/潛行 @= 上升/下降，點按快捷列格子 @= 戰鬥機/潛艇。
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=觸控螢幕：專用的射擊和加速按鈕，瞄準準星。
+Touch players get a controls hint instead of the gamepad one.=觸控玩家會看到操作提示，而不是手把提示。

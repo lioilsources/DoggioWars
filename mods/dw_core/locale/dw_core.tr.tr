@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Kontrolleri değiştir: savaş uçağı <
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=DENİZALTI: sol çubuk @= itki/yanal kayma, bakış @= yön, X @= yukarı, O @= aşağı. Manevralar ve boost kapalı.
 FIGHTER: classic flight controls.=SAVAŞ UÇAĞI: klasik uçuş kontrolleri.
 CHECKPOINT @1/@2=KONTROL NOKTASI @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Savaş uçağının farını aç/kapat
+Headlight on.=Far açık.
+Headlight off.=Far kapalı.
+
+# Music
+Toggle island music=Ada müziğini aç/kapat
+Music on.=Müzik açık.
+Music off.=Müzik kapalı.
+SUBMARINE=DENİZALTI
+FIGHTER=SAVAŞ UÇAĞI
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Android'de doğduktan hemen sonra yaşanan çökme düzeltildi (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Müzik: her ada biyomunun kendi teması var, yaratıkların da kendi sesleri.
+Shot and impact sounds that depend on the material you hit.=Vurduğun malzemeye göre değişen atış ve çarpma sesleri.
+Shots bore tunnels; a headlight lights them (/headlight).=Mermiler tüneller açar; far onları aydınlatır (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Daha büyük yaratıklar, daha çok sayıda, ve artık adaların içinden geçerek uçmuyorlar.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, fare tekerleği) savaş uçağı ile denizaltı arasında geçiş yapar.
+All changes: /version=Tüm değişiklikler: /version
+Show the game version and what changed=Oyun sürümünü ve nelerin değiştiğini göster
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dokunmatik: sol joystick @= itiş ve yatış, sürükleme @= nişan, kazma düğmesi @= ateş (basılı tut), yerleştirme düğmesi @= boost, zıpla/eğil @= yukarı/aşağı, hotbar yuvasına dokunma @= savaş uçağı/denizaltı.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Dokunmatik ekran: nişangâha doğru nişan alan özel ateş ve boost düğmeleri.
+Touch players get a controls hint instead of the gamepad one.=Dokunmatik oyunculara gamepad ipucu yerine kontrol ipucu gösterilir.

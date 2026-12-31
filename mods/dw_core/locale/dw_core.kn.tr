@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=ನಿಯಂತ್ರಣ ಬದಲಿಸ�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ಜಲಾಂತರ್ಗಾಮಿ: ಎಡ ಸ್ಟಿಕ್ @= ತಳ್ಳುವಿಕೆ/ಪಕ್ಕಕ್ಕೆ ಸರಿಯುವಿಕೆ, ನೋಟ @= ದಿಕ್ಕು, X @= ಮೇಲೆ, O @= ಕೆಳಗೆ. ಕಸರತ್ತುಗಳು ಮತ್ತು ಬೂಸ್ಟ್ ಆಫ್ ಆಗಿವೆ.
 FIGHTER: classic flight controls.=ಯುದ್ಧ ವಿಮಾನ: ಸಾಂಪ್ರದಾಯಿಕ ಹಾರಾಟ ನಿಯಂತ್ರಣಗಳು.
 CHECKPOINT @1/@2=ಚೆಕ್‌ಪಾಯಿಂಟ್ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=ಯುದ್ಧ ವಿಮಾನದ ಹೆಡ್‌ಲೈಟ್ ಆನ್/ಆಫ್ ಮಾಡಿ
+Headlight on.=ಹೆಡ್‌ಲೈಟ್ ಆನ್.
+Headlight off.=ಹೆಡ್‌ಲೈಟ್ ಆಫ್.
+
+# Music
+Toggle island music=ದ್ವೀಪದ ಸಂಗೀತ ಆನ್/ಆಫ್ ಮಾಡಿ
+Music on.=ಸಂಗೀತ ಆನ್.
+Music off.=ಸಂಗೀತ ಆಫ್.
+SUBMARINE=ಜಲಾಂತರ್ಗಾಮಿ
+FIGHTER=ಯುದ್ಧ ವಿಮಾನ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=ಸ್ಪಾನ್ ಆದ ತಕ್ಷಣ Android ನಲ್ಲಿ ಆಗುತ್ತಿದ್ದ ಕ್ರ್ಯಾಶ್ ಸರಿಪಡಿಸಲಾಗಿದೆ (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=ಸಂಗೀತ: ಪ್ರತಿ ದ್ವೀಪ ಬಯೋಮ್‌ಗೆ ತನ್ನದೇ ಆದ ರಾಗವಿದೆ, ಜೀವಿಗಳಿಗೆ ತಮ್ಮದೇ ಆದ ಶಬ್ದಗಳಿವೆ.
+Shot and impact sounds that depend on the material you hit.=ನೀವು ಹೊಡೆಯುವ ವಸ್ತುವಿಗೆ ಅನುಗುಣವಾಗಿ ಗುಂಡು ಮತ್ತು ಹೊಡೆತದ ಶಬ್ದಗಳು.
+Shots bore tunnels; a headlight lights them (/headlight).=ಗುಂಡುಗಳು ಸುರಂಗ ಕೊರೆಯುತ್ತವೆ; ಹೆಡ್‌ಲೈಟ್ ಅವನ್ನು ಬೆಳಗಿಸುತ್ತದೆ (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=ದೊಡ್ಡ ಜೀವಿಗಳು, ಹೆಚ್ಚು ಸಂಖ್ಯೆಯಲ್ಲಿ, ಮತ್ತು ಇನ್ನು ದ್ವೀಪಗಳ ಮೂಲಕ ಹಾರುವುದಿಲ್ಲ.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, ಮೌಸ್ ವೀಲ್) ಯುದ್ಧ ವಿಮಾನ ಮತ್ತು ಜಲಾಂತರ್ಗಾಮಿಯ ನಡುವೆ ಬದಲಿಸುತ್ತದೆ.
+All changes: /version=ಎಲ್ಲಾ ಬದಲಾವಣೆಗಳು: /version
+Show the game version and what changed=ಆಟದ ಆವೃತ್ತಿ ಮತ್ತು ಏನು ಬದಲಾಗಿದೆ ಎಂದು ತೋರಿಸಿ
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ಸ್ಪರ್ಶ: ಎಡ ಜಾಯ್‌ಸ್ಟಿಕ್ @= ಒತ್ತಡ ಮತ್ತು ಓರೆ, ಎಳೆಯುವುದು @= ಗುರಿ, ಅಗೆಯುವ ಬಟನ್ @= ಗುಂಡು (ಒತ್ತಿ ಹಿಡಿಯಿರಿ), ಇರಿಸುವ ಬಟನ್ @= ಬೂಸ್ಟ್, ಜಿಗಿತ/ಬಗ್ಗುವುದು @= ಮೇಲೆ/ಕೆಳಗೆ, ಹಾಟ್‌ಬಾರ್ ಸ್ಲಾಟ್ ಟ್ಯಾಪ್ @= ಯುದ್ಧ ವಿಮಾನ/ಜಲಾಂತರ್ಗಾಮಿ.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ಟಚ್‌ಸ್ಕ್ರೀನ್: ಕ್ರಾಸ್‌ಹೇರ್‌ನತ್ತ ಗುರಿಯಿಡುವ ಗುಂಡು ಮತ್ತು ಬೂಸ್ಟ್‌ಗಾಗಿ ಪ್ರತ್ಯೇಕ ಬಟನ್‌ಗಳು.
+Touch players get a controls hint instead of the gamepad one.=ಸ್ಪರ್ಶ ಆಟಗಾರರಿಗೆ ಗೇಮ್‌ಪ್ಯಾಡ್ ಸುಳಿವಿನ ಬದಲು ನಿಯಂತ್ರಣ ಸುಳಿವು ಸಿಗುತ್ತದೆ.

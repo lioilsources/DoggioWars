@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=নিয়ন্ত্রণ বদল�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ডুবোজাহাজ: বাম স্টিক @= ধাক্কা/পাশে সরা, দৃষ্টি @= দিক, X @= উপরে, O @= নিচে। কসরত ও বুস্ট বন্ধ।
 FIGHTER: classic flight controls.=যুদ্ধবিমান: ক্লাসিক উড্ডয়ন নিয়ন্ত্রণ।
 CHECKPOINT @1/@2=চেকপয়েন্ট @1/@2
+
+# Headlight
+Toggle the fighter's headlight=যুদ্ধবিমানের হেডলাইট চালু/বন্ধ করুন
+Headlight on.=হেডলাইট চালু।
+Headlight off.=হেডলাইট বন্ধ।
+
+# Music
+Toggle island music=দ্বীপের সংগীত চালু/বন্ধ করুন
+Music on.=সংগীত চালু।
+Music off.=সংগীত বন্ধ।
+SUBMARINE=ডুবোজাহাজ
+FIGHTER=যুদ্ধবিমান
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=অ্যান্ড্রয়েডে স্পন হওয়ার ঠিক পরের ক্র্যাশ ঠিক করা হয়েছে (Invalid vector coordinate y)।
+Music: every island biome has its own theme, creatures have their own sounds.=সংগীত: প্রতিটি দ্বীপ বায়োমের নিজস্ব সুর আছে, প্রাণীদেরও নিজস্ব শব্দ আছে।
+Shot and impact sounds that depend on the material you hit.=আপনি যে উপাদানে আঘাত করেন তার উপর নির্ভর করে গুলি ও আঘাতের শব্দ।
+Shots bore tunnels; a headlight lights them (/headlight).=গুলি সুড়ঙ্গ খোঁড়ে; হেডলাইট সেগুলো আলোকিত করে (/headlight)।
+Bigger creatures, more of them, no longer flying through islands.=আরও বড় প্রাণী, সংখ্যায় বেশি, আর দ্বীপের ভেতর দিয়ে উড়ে যায় না।
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, মাউস হুইল) যুদ্ধবিমান ও ডুবোজাহাজের মধ্যে বদলায়।
+All changes: /version=সব পরিবর্তন: /version
+Show the game version and what changed=গেমের সংস্করণ ও কী বদলেছে দেখান
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=টাচ: বাঁ জয়স্টিক @= থ্রাস্ট ও ব্যাঙ্ক, টেনে সরানো @= লক্ষ্য, খোঁড়ার বোতাম @= গুলি (চেপে ধরুন), বসানোর বোতাম @= বুস্ট, লাফ/নিচু হওয়া @= উপর/নিচ, হটবারের ঘরে ট্যাপ @= যুদ্ধবিমান/ডুবোজাহাজ।
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=টাচস্ক্রিন: গুলি ও বুস্টের আলাদা বোতাম, যা ক্রসহেয়ারের দিকে লক্ষ্য করে।
+Touch players get a controls hint instead of the gamepad one.=টাচ খেলোয়াড়রা গেমপ্যাডের বদলে নিয়ন্ত্রণের ইঙ্গিত পান।

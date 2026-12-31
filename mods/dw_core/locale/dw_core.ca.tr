@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Canvia els controls: caça <-> submarí
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SUBMARÍ: estic esquerre @= empenta/desplaçament lateral, mirada @= rumb, X @= amunt, O @= avall. Acrobàcies i turbo desactivats.
 FIGHTER: classic flight controls.=CAÇA: controls de vol clàssics.
 CHECKPOINT @1/@2=PUNT DE CONTROL @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Activa/desactiva el far del caça
+Headlight on.=Far encès.
+Headlight off.=Far apagat.
+
+# Music
+Toggle island music=Activa/desactiva la música de les illes
+Music on.=Música activada.
+Music off.=Música desactivada.
+SUBMARINE=SUBMARÍ
+FIGHTER=CAÇA
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Corregit un error a Android just després d'aparèixer (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Música: cada bioma d'illa té el seu propi tema i les criatures tenen els seus propis sons.
+Shot and impact sounds that depend on the material you hit.=Sons de tret i d'impacte que depenen del material que toques.
+Shots bore tunnels; a headlight lights them (/headlight).=Els trets foraden túnels; el far els il·lumina (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Criatures més grans, més nombroses i que ja no travessen les illes volant.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, roda del ratolí) canvien entre caça i submarí.
+All changes: /version=Tots els canvis: /version
+Show the game version and what changed=Mostra la versió del joc i què ha canviat
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Tàctil: joystick esquerre @= empenta i inclinació, arrossegar @= apuntar, botó de picar @= disparar (mantén), botó de col·locar @= impuls, salt/ajupir-se @= amunt/avall, toca una casella de la barra @= caça/submarí.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Pantalla tàctil: botons propis de disparar i d'impuls que apunten a la mira.
+Touch players get a controls hint instead of the gamepad one.=Els jugadors tàctils reben una pista de controls en lloc de la del gamepad.

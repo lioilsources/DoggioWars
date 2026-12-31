@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Đổi điều khiển: tiêm kích <-> t
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=TÀU NGẦM: cần trái @= lực đẩy/dịch ngang, hướng nhìn @= hướng đi, X @= lên, O @= xuống. Nhào lộn và tăng tốc bị tắt.
 FIGHTER: classic flight controls.=TIÊM KÍCH: điều khiển bay cổ điển.
 CHECKPOINT @1/@2=ĐIỂM KIỂM TRA @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Bật/tắt đèn pha của tiêm kích
+Headlight on.=Đèn pha đã bật.
+Headlight off.=Đèn pha đã tắt.
+
+# Music
+Toggle island music=Bật/tắt nhạc đảo
+Music on.=Nhạc đã bật.
+Music off.=Nhạc đã tắt.
+SUBMARINE=TÀU NGẦM
+FIGHTER=TIÊM KÍCH
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Đã sửa lỗi văng trên Android ngay sau khi xuất hiện (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Nhạc: mỗi quần xã đảo có chủ đề riêng, các sinh vật có âm thanh riêng.
+Shot and impact sounds that depend on the material you hit.=Âm thanh bắn và va chạm phụ thuộc vào vật liệu bạn bắn trúng.
+Shots bore tunnels; a headlight lights them (/headlight).=Đạn khoan thành đường hầm; đèn pha chiếu sáng chúng (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Sinh vật to hơn, nhiều hơn và không còn bay xuyên qua đảo.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, con lăn chuột) chuyển giữa tiêm kích và tàu ngầm.
+All changes: /version=Tất cả thay đổi: /version
+Show the game version and what changed=Hiện phiên bản game và những gì đã thay đổi
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Cảm ứng: cần điều khiển trái @= lực đẩy và nghiêng, kéo @= ngắm, nút đào @= bắn (giữ), nút đặt @= tăng tốc, nhảy/cúi @= lên/xuống, chạm ô thanh nhanh @= tiêm kích/tàu ngầm.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Màn hình cảm ứng: nút bắn và tăng tốc riêng, nhắm vào tâm ngắm.
+Touch players get a controls hint instead of the gamepad one.=Người chơi cảm ứng nhận gợi ý điều khiển thay cho gợi ý tay cầm.

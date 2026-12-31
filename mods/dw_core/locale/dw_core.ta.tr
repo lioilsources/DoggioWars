@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=கட்டுப்பாட்டை �
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=நீர்மூழ்கி: இடது குச்சி @= உந்துதல்/பக்கவாட்டு நகர்வு, பார்வை @= திசை, X @= மேலே, O @= கீழே. சாகசங்களும் பூஸ்டும் அணைக்கப்பட்டுள்ளன.
 FIGHTER: classic flight controls.=போர் விமானம்: பாரம்பரிய பறப்புக் கட்டுப்பாடுகள்.
 CHECKPOINT @1/@2=சோதனைப்புள்ளி @1/@2
+
+# Headlight
+Toggle the fighter's headlight=போர் விமானத்தின் முகப்பு விளக்கை இயக்கு/அணை
+Headlight on.=முகப்பு விளக்கு இயக்கம்.
+Headlight off.=முகப்பு விளக்கு அணைப்பு.
+
+# Music
+Toggle island music=தீவு இசையை இயக்கு/அணை
+Music on.=இசை இயக்கம்.
+Music off.=இசை அணைப்பு.
+SUBMARINE=நீர்மூழ்கி
+FIGHTER=போர் விமானம்
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=ஸ்பான் ஆனவுடன் Android-இல் ஏற்பட்ட செயலிழப்பு சரிசெய்யப்பட்டது (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=இசை: ஒவ்வொரு தீவு உயிரியலுக்கும் தனி இசை உண்டு, உயிரினங்களுக்கும் தனி ஒலிகள் உண்டு.
+Shot and impact sounds that depend on the material you hit.=நீங்கள் தாக்கும் பொருளைப் பொறுத்து மாறும் சுடும் மற்றும் மோதல் ஒலிகள்.
+Shots bore tunnels; a headlight lights them (/headlight).=குண்டுகள் சுரங்கங்களைத் துளைக்கும்; முகப்பு விளக்கு அவற்றை ஒளிரச் செய்யும் (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=பெரிய உயிரினங்கள், அதிக எண்ணிக்கையில், இனி தீவுகளுக்குள் ஊடுருவிப் பறக்காது.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, மவுஸ் சக்கரம்) போர் விமானத்துக்கும் நீர்மூழ்கிக்கும் இடையே மாற்றும்.
+All changes: /version=அனைத்து மாற்றங்கள்: /version
+Show the game version and what changed=விளையாட்டின் பதிப்பையும் என்ன மாறியது என்பதையும் காட்டு
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=தொடுதல்: இடது ஜாய்ஸ்டிக் @= உந்துவிசை மற்றும் சாய்வு, இழுத்தல் @= குறிவைத்தல், தோண்டும் பொத்தான் @= சுடுதல் (பிடித்திருங்கள்), வைக்கும் பொத்தான் @= பூஸ்ட், தாவு/பதுங்கு @= மேல்/கீழ், ஹாட்பார் இடத்தைத் தட்டுதல் @= போர் விமானம்/நீர்மூழ்கி.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=தொடுதிரை: குறுக்குநூலை நோக்கிக் குறிவைக்கும் சுடுதல் மற்றும் பூஸ்டுக்கான தனிப் பொத்தான்கள்.
+Touch players get a controls hint instead of the gamepad one.=தொடு வீரர்களுக்கு கேம்பேட் குறிப்புக்குப் பதிலாக கட்டுப்பாட்டுக் குறிப்பு கிடைக்கும்.

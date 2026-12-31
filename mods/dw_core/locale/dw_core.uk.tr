@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Змінити керування: вин
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ПІДВОДНИЙ ЧОВЕН: лівий стік @= тяга/зсув убік, погляд @= курс, X @= вгору, O @= вниз. Трюки й форсаж вимкнено.
 FIGHTER: classic flight controls.=ВИНИЩУВАЧ: класичне льотне керування.
 CHECKPOINT @1/@2=КОНТРОЛЬНА ТОЧКА @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Увімкнути/вимкнути фару винищувача
+Headlight on.=Фару ввімкнено.
+Headlight off.=Фару вимкнено.
+
+# Music
+Toggle island music=Увімкнути/вимкнути музику островів
+Music on.=Музику ввімкнено.
+Music off.=Музику вимкнено.
+SUBMARINE=ПІДВОДНИЙ ЧОВЕН
+FIGHTER=ВИНИЩУВАЧ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Виправлено збій на Android одразу після появи (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Музика: кожен біом острова має свою тему, а істоти мають власні звуки.
+Shot and impact sounds that depend on the material you hit.=Звуки пострілів і влучань залежать від матеріалу, у який ви влучили.
+Shots bore tunnels; a headlight lights them (/headlight).=Постріли пробивають тунелі, а фара їх освітлює (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Істоти стали більшими, їх побільшало, і вони більше не пролітають крізь острови.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, колесо миші) перемикають винищувач і підводний човен.
+All changes: /version=Усі зміни: /version
+Show the game version and what changed=Показати версію гри та що змінилося
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Дотик: лівий джойстик @= тяга і крен, перетягування @= приціл, кнопка копання @= стрільба (утримувати), кнопка розміщення @= форсаж, стрибок/присідання @= вгору/вниз, дотик до комірки хотбара @= винищувач/підводний човен.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Сенсорний екран: окремі кнопки стрільби та форсажу, що цілять у приціл.
+Touch players get a controls hint instead of the gamepad one.=Гравці із сенсорним керуванням отримують підказку щодо керування замість підказки для геймпада.

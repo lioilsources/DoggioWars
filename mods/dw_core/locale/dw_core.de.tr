@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Steuerung umschalten: Kampfflugzeug <-> U
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=U-BOOT: linker Stick @= Schub/Seitwärts, Blick @= Kurs, X @= hoch, O @= runter. Tricks und Boost sind aus.
 FIGHTER: classic flight controls.=KAMPFFLUGZEUG: klassische Flugsteuerung.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Scheinwerfer des Kampfflugzeugs umschalten
+Headlight on.=Scheinwerfer an.
+Headlight off.=Scheinwerfer aus.
+
+# Music
+Toggle island music=Inselmusik umschalten
+Music on.=Musik an.
+Music off.=Musik aus.
+SUBMARINE=U-BOOT
+FIGHTER=KAMPFFLUGZEUG
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Absturz auf Android direkt nach dem Spawnen behoben (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musik: Jedes Insel-Biom hat sein eigenes Thema, die Kreaturen haben eigene Geräusche.
+Shot and impact sounds that depend on the material you hit.=Schuss- und Einschlaggeräusche, die vom getroffenen Material abhängen.
+Shots bore tunnels; a headlight lights them (/headlight).=Schüsse bohren Tunnel; ein Scheinwerfer leuchtet sie aus (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Größere Kreaturen, mehr davon, und sie fliegen nicht mehr durch Inseln.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, Mausrad) wechseln zwischen Kampfflugzeug und U-Boot.
+All changes: /version=Alle Änderungen: /version
+Show the game version and what changed=Zeigt die Spielversion und was sich geändert hat
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: linker Joystick @= Schub und Neigung, Ziehen @= Zielen, Abbau-Taste @= Schießen (halten), Platzieren-Taste @= Boost, Springen/Schleichen @= hoch/runter, Tippen auf einen Hotbar-Platz @= Kampfflugzeug/U-Boot.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Touchscreen: eigene Tasten für Schuss und Boost, die auf das Fadenkreuz zielen.
+Touch players get a controls hint instead of the gamepad one.=Touch-Spieler bekommen einen Steuerungshinweis statt des Gamepad-Hinweises.

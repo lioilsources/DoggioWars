@@ -31,6 +31,33 @@ Switch controls: fighter <-> submarine=Přepnutí ovládání: stíhačka <-> po
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=PONORKA: levá páčka @= tah/úkrok, pohled @= kurz, X @= nahoru, ○ @= dolů. Triky a boost vypnuty.
 FIGHTER: classic flight controls.=STÍHAČKA: klasické letecké ovládání.
 
+# Headlight
+Toggle the fighter's headlight=Zapne/vypne světlomet stíhačky
+Headlight on.=Světlomet zapnut.
+Headlight off.=Světlomet vypnut.
+
+# Music
+Toggle island music=Zapne/vypne hudbu ostrovů
+Music on.=Hudba zapnuta.
+Music off.=Hudba vypnuta.
+SUBMARINE=PONORKA
+FIGHTER=STÍHAČKA
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Opraven pád na Androidu hned po spawnu (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Hudba: každý biom ostrova má své téma, bytosti mají vlastní zvuky.
+Shot and impact sounds that depend on the material you hit.=Zvuk výstřelu a zásahů podle materiálu, do kterého se trefíš.
+Shots bore tunnels; a headlight lights them (/headlight).=Střely provrtávají tunely, světlomet je osvítí (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Větší bytosti, víc jich a už nelétají skrz ostrovy.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, kolečko myši) přepíná stíhačku a ponorku.
+All changes: /version=Všechny změny: /version
+Show the game version and what changed=Ukáže verzi hry a co se změnilo
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dotyk: levý joystick @= tah a náklon, tažení prstem @= míření, tlačítko těžit @= střelba (držet), tlačítko pokládat @= boost, skok/plížení @= nahoru/dolů, klepnutí na slot hotbaru @= stíhačka/ponorka.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Dotyk: samostatná tlačítka pro střelbu a boost, která míří na zaměřovač.
+Touch players get a controls hint instead of the gamepad one.=Na dotyku se po připojení ukáže nápověda k dotykovému ovládání místo gamepadu.
+
 # Added for the all-languages pass
 SCORE @1=SKÓRE @1
 Gamepad: PS4/PS5 DualShock needs Settings -> Controls -> Gamepads -> Joystick type @= ps5. Xbox works on 'auto'. See GAMEPAD.md.=Gamepad: DualShock PS4/PS5 potřebuje Nastavení -> Ovládání -> Gamepady -> Typ joysticku @= ps5. Xbox funguje na „auto“. Viz GAMEPAD.md.

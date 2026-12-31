@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Irányítás váltása: vadászgép <-> t
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=TENGERALATTJÁRÓ: bal kar @= tolóerő/oldalazás, nézés @= irány, X @= fel, O @= le. A trükkök és a boost ki vannak kapcsolva.
 FIGHTER: classic flight controls.=VADÁSZGÉP: klasszikus repülésirányítás.
 CHECKPOINT @1/@2=ELLENŐRZŐPONT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=A vadászgép fényszórójának be/ki
+Headlight on.=Fényszóró be.
+Headlight off.=Fényszóró ki.
+
+# Music
+Toggle island music=A szigetek zenéjének be/ki
+Music on.=Zene be.
+Music off.=Zene ki.
+SUBMARINE=TENGERALATTJÁRÓ
+FIGHTER=VADÁSZGÉP
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Javítva egy Androidon közvetlenül a megjelenés után előforduló összeomlás (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Zene: minden szigetbiómnak saját témája van, a lényeknek pedig saját hangjaik.
+Shot and impact sounds that depend on the material you hit.=A lövések és találatok hangja attól függ, milyen anyagot találsz el.
+Shots bore tunnels; a headlight lights them (/headlight).=A lövések alagutakat fúrnak; a fényszóró megvilágítja őket (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Nagyobb lények, több belőlük, és már nem repülnek át a szigeteken.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, egérgörgő) vált a vadászgép és a tengeralattjáró között.
+All changes: /version=Minden változás: /version
+Show the game version and what changed=Megmutatja a játék verzióját és mi változott
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Érintés: bal joystick @= tolóerő és dőlés, húzás @= célzás, ásás gomb @= lövés (nyomva tartva), lerakás gomb @= boost, ugrás/lopakodás @= fel/le, koppintás egy gyorssáv-helyre @= vadászgép/tengeralattjáró.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Érintőképernyő: külön lövés és boost gombok, amelyek a célkeresztre céloznak.
+Touch players get a controls hint instead of the gamepad one.=Az érintőképernyős játékosok gamepad-tipp helyett irányítási tippet kapnak.

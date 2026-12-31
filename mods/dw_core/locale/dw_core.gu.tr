@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=નિયંત્રણ બદલો: �
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=સબમરીન: ડાબી સ્ટિક @= ધક્કો/બાજુમાં ખસવું, નજર @= દિશા, X @= ઉપર, O @= નીચે. કરતબો અને બૂસ્ટ બંધ છે.
 FIGHTER: classic flight controls.=લડાકુ વિમાન: ક્લાસિક ઉડાન નિયંત્રણો.
 CHECKPOINT @1/@2=ચેકપોઇન્ટ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=લડાકુ વિમાનની હેડલાઇટ ચાલુ/બંધ કરો
+Headlight on.=હેડલાઇટ ચાલુ.
+Headlight off.=હેડલાઇટ બંધ.
+
+# Music
+Toggle island music=ટાપુનું સંગીત ચાલુ/બંધ કરો
+Music on.=સંગીત ચાલુ.
+Music off.=સંગીત બંધ.
+SUBMARINE=સબમરીન
+FIGHTER=લડાકુ વિમાન
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=સ્પૉન થયા પછી તરત Android પર થતો ક્રેશ ઠીક કર્યો (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=સંગીત: દરેક ટાપુ બાયોમની પોતાની ધૂન છે અને જીવોના પોતાના અવાજો છે.
+Shot and impact sounds that depend on the material you hit.=તમે જે સામગ્રી પર ફટકો છો તેના આધારે ગોળી અને અથડામણના અવાજો.
+Shots bore tunnels; a headlight lights them (/headlight).=ગોળીઓ ટનલ ખોદે છે; હેડલાઇટ તેમને પ્રકાશિત કરે છે (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=મોટા જીવો, વધુ સંખ્યામાં, અને હવે ટાપુઓમાંથી ઉડતા નથી.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, માઉસ વ્હીલ) લડાકુ વિમાન અને સબમરીન વચ્ચે બદલે છે.
+All changes: /version=બધા ફેરફારો: /version
+Show the game version and what changed=ગેમનું વર્ઝન અને શું બદલાયું તે બતાવો
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ટચ: ડાબી જોયસ્ટિક @= થ્રસ્ટ અને ઝુકાવ, ખેંચવું @= નિશાન, ખોદવાનું બટન @= ગોળી (દબાવી રાખો), મૂકવાનું બટન @= બૂસ્ટ, કૂદકો/નીચે નમવું @= ઉપર/નીચે, હોટબારના ખાનામાં ટૅપ @= લડાકુ વિમાન/સબમરીન.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ટચસ્ક્રીન: ગોળી અને બૂસ્ટ માટે અલગ બટનો, જે ક્રોસહેર તરફ નિશાન લે છે.
+Touch players get a controls hint instead of the gamepad one.=ટચ ખેલાડીઓને ગેમપેડના સંકેતને બદલે નિયંત્રણ સંકેત મળે છે.

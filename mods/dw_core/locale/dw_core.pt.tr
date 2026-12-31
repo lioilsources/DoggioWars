@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Trocar controlos: caça <-> submarino
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SUBMARINO: manípulo esquerdo @= impulso/deslocação lateral, olhar @= rumo, X @= subir, O @= descer. Manobras e turbo desligados.
 FIGHTER: classic flight controls.=CAÇA: controlos de voo clássicos.
 CHECKPOINT @1/@2=PONTO DE CONTROLO @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Liga/desliga o farol do caça
+Headlight on.=Farol ligado.
+Headlight off.=Farol desligado.
+
+# Music
+Toggle island music=Liga/desliga a música das ilhas
+Music on.=Música ligada.
+Music off.=Música desligada.
+SUBMARINE=SUBMARINO
+FIGHTER=CAÇA
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Corrigido um erro no Android logo após o spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Música: cada bioma de ilha tem o seu próprio tema, e as criaturas têm os seus próprios sons.
+Shot and impact sounds that depend on the material you hit.=Sons de tiro e de impacto que dependem do material atingido.
+Shots bore tunnels; a headlight lights them (/headlight).=Os tiros perfuram túneis; um farol ilumina-os (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Criaturas maiores, em maior número, e que já não atravessam as ilhas a voar.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, roda do rato) alternam entre caça e submarino.
+All changes: /version=Todas as alterações: /version
+Show the game version and what changed=Mostra a versão do jogo e o que mudou
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Toque: joystick esquerdo @= propulsão e inclinação, arrastar @= apontar, botão de escavar @= disparar (manter), botão de colocar @= turbo, saltar/agachar @= subir/descer, tocar numa ranhura da hotbar @= caça/submarino.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Ecrã tátil: botões próprios de disparo e turbo que apontam à mira.
+Touch players get a controls hint instead of the gamepad one.=Os jogadores em modo tátil recebem uma dica de controlos em vez da dica do gamepad.

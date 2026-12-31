@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=ਕੰਟਰੋਲ ਬਦਲੋ: ਲੜ�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ਪਣਡੁੱਬੀ: ਖੱਬੀ ਸਟਿੱਕ @= ਧੱਕਾ/ਪਾਸੇ ਖਿਸਕਣਾ, ਨਜ਼ਰ @= ਦਿਸ਼ਾ, X @= ਉੱਪਰ, O @= ਹੇਠਾਂ। ਕਰਤਬ ਅਤੇ ਬੂਸਟ ਬੰਦ ਹਨ।
 FIGHTER: classic flight controls.=ਲੜਾਕੂ ਜਹਾਜ਼: ਕਲਾਸਿਕ ਉਡਾਣ ਕੰਟਰੋਲ।
 CHECKPOINT @1/@2=ਚੈਕਪੁਆਇੰਟ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=ਲੜਾਕੂ ਜਹਾਜ਼ ਦੀ ਹੈੱਡਲਾਈਟ ਚਾਲੂ/ਬੰਦ ਕਰੋ
+Headlight on.=ਹੈੱਡਲਾਈਟ ਚਾਲੂ।
+Headlight off.=ਹੈੱਡਲਾਈਟ ਬੰਦ।
+
+# Music
+Toggle island music=ਟਾਪੂ ਦਾ ਸੰਗੀਤ ਚਾਲੂ/ਬੰਦ ਕਰੋ
+Music on.=ਸੰਗੀਤ ਚਾਲੂ।
+Music off.=ਸੰਗੀਤ ਬੰਦ।
+SUBMARINE=ਪਣਡੁੱਬੀ
+FIGHTER=ਲੜਾਕੂ ਜਹਾਜ਼
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=ਸਪੌਨ ਹੋਣ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ Android 'ਤੇ ਹੋਣ ਵਾਲਾ ਕਰੈਸ਼ ਠੀਕ ਕੀਤਾ (Invalid vector coordinate y)।
+Music: every island biome has its own theme, creatures have their own sounds.=ਸੰਗੀਤ: ਹਰ ਟਾਪੂ ਬਾਇਓਮ ਦੀ ਆਪਣੀ ਧੁਨ ਹੈ ਅਤੇ ਜੀਵਾਂ ਦੀਆਂ ਆਪਣੀਆਂ ਆਵਾਜ਼ਾਂ ਹਨ।
+Shot and impact sounds that depend on the material you hit.=ਗੋਲੀ ਅਤੇ ਟੱਕਰ ਦੀਆਂ ਆਵਾਜ਼ਾਂ ਉਸ ਸਮੱਗਰੀ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀਆਂ ਹਨ ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਮਾਰਦੇ ਹੋ।
+Shots bore tunnels; a headlight lights them (/headlight).=ਗੋਲੀਆਂ ਸੁਰੰਗਾਂ ਪੁੱਟਦੀਆਂ ਹਨ; ਹੈੱਡਲਾਈਟ ਉਨ੍ਹਾਂ ਨੂੰ ਰੁਸ਼ਨਾਉਂਦੀ ਹੈ (/headlight)।
+Bigger creatures, more of them, no longer flying through islands.=ਵੱਡੇ ਜੀਵ, ਵੱਧ ਗਿਣਤੀ ਵਿੱਚ, ਅਤੇ ਹੁਣ ਟਾਪੂਆਂ ਵਿੱਚੋਂ ਦੀ ਨਹੀਂ ਉੱਡਦੇ।
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, ਮਾਊਸ ਵ੍ਹੀਲ) ਲੜਾਕੂ ਜਹਾਜ਼ ਅਤੇ ਪਣਡੁੱਬੀ ਵਿਚਕਾਰ ਬਦਲਦੇ ਹਨ।
+All changes: /version=ਸਾਰੀਆਂ ਤਬਦੀਲੀਆਂ: /version
+Show the game version and what changed=ਗੇਮ ਦਾ ਵਰਜ਼ਨ ਅਤੇ ਕੀ ਬਦਲਿਆ ਹੈ ਦਿਖਾਓ
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ਟੱਚ: ਖੱਬਾ ਜੋਇਸਟਿਕ @= ਥ੍ਰਸਟ ਅਤੇ ਝੁਕਾਅ, ਖਿੱਚਣਾ @= ਨਿਸ਼ਾਨਾ, ਖੋਦਣ ਦਾ ਬਟਨ @= ਗੋਲੀ (ਦਬਾ ਕੇ ਰੱਖੋ), ਰੱਖਣ ਦਾ ਬਟਨ @= ਬੂਸਟ, ਛਾਲ/ਝੁਕਣਾ @= ਉੱਪਰ/ਹੇਠਾਂ, ਹੌਟਬਾਰ ਦੇ ਖਾਨੇ 'ਤੇ ਟੈਪ @= ਲੜਾਕੂ ਜਹਾਜ਼/ਪਣਡੁੱਬੀ।
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ਟੱਚਸਕ੍ਰੀਨ: ਕਰਾਸਹੇਅਰ ਵੱਲ ਨਿਸ਼ਾਨਾ ਲਾਉਣ ਵਾਲੇ ਗੋਲੀ ਅਤੇ ਬੂਸਟ ਲਈ ਵੱਖਰੇ ਬਟਨ।
+Touch players get a controls hint instead of the gamepad one.=ਟੱਚ ਖਿਡਾਰੀਆਂ ਨੂੰ ਗੇਮਪੈਡ ਸੰਕੇਤ ਦੀ ਥਾਂ ਨਿਯੰਤਰਣ ਸੰਕੇਤ ਮਿਲਦਾ ਹੈ।

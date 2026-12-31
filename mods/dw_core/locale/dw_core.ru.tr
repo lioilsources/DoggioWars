@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Сменить управление: ис
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ПОДЛОДКА: левый стик @= тяга/смещение вбок, взгляд @= курс, X @= вверх, O @= вниз. Трюки и форсаж отключены.
 FIGHTER: classic flight controls.=ИСТРЕБИТЕЛЬ: классическое лётное управление.
 CHECKPOINT @1/@2=КОНТРОЛЬНАЯ ТОЧКА @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Включить/выключить фару истребителя
+Headlight on.=Фара включена.
+Headlight off.=Фара выключена.
+
+# Music
+Toggle island music=Включить/выключить музыку островов
+Music on.=Музыка включена.
+Music off.=Музыка выключена.
+SUBMARINE=ПОДЛОДКА
+FIGHTER=ИСТРЕБИТЕЛЬ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Исправлен вылет на Android сразу после появления (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Музыка: у каждого биома острова своя тема, а у существ свои звуки.
+Shot and impact sounds that depend on the material you hit.=Звуки выстрелов и попаданий зависят от материала, в который вы попали.
+Shots bore tunnels; a headlight lights them (/headlight).=Выстрелы пробивают тоннели, а фара их освещает (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Существа стали крупнее, их больше, и они больше не пролетают сквозь острова.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, колесо мыши) переключают истребитель и подлодку.
+All changes: /version=Все изменения: /version
+Show the game version and what changed=Показать версию игры и что изменилось
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Сенсор: левый джойстик @= тяга и крен, перетаскивание @= прицел, кнопка копания @= стрельба (удерживать), кнопка установки @= форсаж, прыжок/приседание @= вверх/вниз, касание ячейки хотбара @= истребитель/подлодка.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Сенсорный экран: отдельные кнопки стрельбы и форсажа, которые целятся в перекрестие.
+Touch players get a controls hint instead of the gamepad one.=Игроки с сенсорным управлением получают подсказку по управлению вместо подсказки для геймпада.

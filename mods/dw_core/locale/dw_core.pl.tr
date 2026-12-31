@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Zmień sterowanie: myśliwiec <-> łódź
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ŁÓDŹ PODWODNA: lewa gałka @= ciąg/ruch w bok, spojrzenie @= kurs, X @= w górę, O @= w dół. Akrobacje i dopalacz wyłączone.
 FIGHTER: classic flight controls.=MYŚLIWIEC: klasyczne sterowanie lotem.
 CHECKPOINT @1/@2=PUNKT KONTROLNY @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Włącz/wyłącz reflektor myśliwca
+Headlight on.=Reflektor włączony.
+Headlight off.=Reflektor wyłączony.
+
+# Music
+Toggle island music=Włącz/wyłącz muzykę wysp
+Music on.=Muzyka włączona.
+Music off.=Muzyka wyłączona.
+SUBMARINE=ŁÓDŹ PODWODNA
+FIGHTER=MYŚLIWIEC
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Naprawiono awarię na Androidzie zaraz po pojawieniu się (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Muzyka: każdy biom wyspy ma własny motyw, a stworzenia własne dźwięki.
+Shot and impact sounds that depend on the material you hit.=Dźwięki strzałów i uderzeń zależne od materiału, w który trafiasz.
+Shots bore tunnels; a headlight lights them (/headlight).=Pociski wiercą tunele, a reflektor je oświetla (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Większe stworzenia, więcej ich i już nie latają przez wyspy.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, kółko myszy) przełączają między myśliwcem a łodzią podwodną.
+All changes: /version=Wszystkie zmiany: /version
+Show the game version and what changed=Pokaż wersję gry i co się zmieniło
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dotyk: lewy joystick @= ciąg i przechył, przeciąganie @= celowanie, przycisk kopania @= strzał (przytrzymaj), przycisk stawiania @= boost, skok/skradanie @= w górę/w dół, stuknięcie w miejsce na pasku @= myśliwiec/łódź podwodna.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Ekran dotykowy: osobne przyciski strzału i boosta, które celują w celownik.
+Touch players get a controls hint instead of the gamepad one.=Gracze dotykowi dostają podpowiedź o sterowaniu zamiast podpowiedzi o padzie.

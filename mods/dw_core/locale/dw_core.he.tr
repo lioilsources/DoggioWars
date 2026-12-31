@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=החלפת שליטה: מטוס קרבי 
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=צוללת: סטיק שמאלי @= דחף/תזוזה הצידה, מבט @= כיוון, X @= למעלה, O @= למטה. תרגילים והאצה כבויים.
 FIGHTER: classic flight controls.=מטוס קרבי: שליטת טיסה קלאסית.
 CHECKPOINT @1/@2=נקודת ביקורת @1/@2
+
+# Headlight
+Toggle the fighter's headlight=הפעלה/כיבוי של הפנס הקדמי של המטוס הקרבי
+Headlight on.=הפנס הקדמי דולק.
+Headlight off.=הפנס הקדמי כבוי.
+
+# Music
+Toggle island music=הפעלה/כיבוי של מוזיקת האיים
+Music on.=המוזיקה פועלת.
+Music off.=המוזיקה כבויה.
+SUBMARINE=צוללת
+FIGHTER=מטוס קרבי
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=תוקנה קריסה באנדרואיד מיד לאחר הצצה (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=מוזיקה: לכל ביומה של אי יש נעימה משלו, וליצורים יש צלילים משלהם.
+Shot and impact sounds that depend on the material you hit.=צלילי ירי ופגיעה התלויים בחומר שפגעת בו.
+Shots bore tunnels; a headlight lights them (/headlight).=ירי קודח מנהרות; פנס קדמי מאיר אותן (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=יצורים גדולים יותר, רבים יותר, ואינם עוד עפים דרך איים.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, גלגלת העכבר) מחליפים בין מטוס קרבי לצוללת.
+All changes: /version=כל השינויים: /version
+Show the game version and what changed=הצגת גרסת המשחק ומה השתנה
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=מגע: ג'ויסטיק שמאלי @= דחף והטיה, גרירה @= כיוון, כפתור חפירה @= ירי (להחזיק), כפתור הנחה @= האצה, קפיצה/התכופפות @= למעלה/למטה, הקשה על משבצת בסרגל @= מטוס קרבי/צוללת.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=מסך מגע: כפתורי ירי והאצה ייעודיים שמכוונים אל הכוונת.
+Touch players get a controls hint instead of the gamepad one.=שחקני מגע מקבלים רמז שליטה במקום הרמז של בקר המשחק.

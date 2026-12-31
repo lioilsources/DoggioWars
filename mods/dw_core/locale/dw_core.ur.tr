@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=کنٹرول بدلیں: لڑاکا طی�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=آبدوز: بایاں اسٹک @= دھکیل/پہلو کی حرکت، نظر @= سمت، X @= اوپر، O @= نیچے۔ کرتب اور بوسٹ بند ہیں۔
 FIGHTER: classic flight controls.=لڑاکا طیارہ: کلاسک پرواز کنٹرول۔
 CHECKPOINT @1/@2=چیک پوائنٹ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=لڑاکا طیارے کی ہیڈلائٹ آن/آف کریں
+Headlight on.=ہیڈلائٹ آن۔
+Headlight off.=ہیڈلائٹ آف۔
+
+# Music
+Toggle island music=جزیرے کی موسیقی آن/آف کریں
+Music on.=موسیقی آن۔
+Music off.=موسیقی آف۔
+SUBMARINE=آبدوز
+FIGHTER=لڑاکا طیارہ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=اسپان ہوتے ہی اینڈرائیڈ پر ہونے والا کریش ٹھیک کر دیا گیا (Invalid vector coordinate y)۔
+Music: every island biome has its own theme, creatures have their own sounds.=موسیقی: ہر جزیرے کے بایوم کی اپنی دھن ہے اور مخلوقات کی اپنی آوازیں ہیں۔
+Shot and impact sounds that depend on the material you hit.=گولی اور ٹکراؤ کی آوازیں اس مواد پر منحصر ہیں جسے آپ نشانہ بناتے ہیں۔
+Shots bore tunnels; a headlight lights them (/headlight).=گولیاں سرنگیں کھودتی ہیں؛ ہیڈلائٹ انہیں روشن کرتی ہے (/headlight)۔
+Bigger creatures, more of them, no longer flying through islands.=بڑی مخلوقات، زیادہ تعداد میں، اور اب جزیروں میں سے ہو کر نہیں اڑتیں۔
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB، ماؤس وہیل) لڑاکا طیارے اور آبدوز کے درمیان بدلتے ہیں۔
+All changes: /version=تمام تبدیلیاں: /version
+Show the game version and what changed=گیم کا ورژن اور کیا بدلا ہے دکھائیں
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ٹچ: بایاں جوائسٹک @= تھرسٹ اور جھکاؤ، گھسیٹنا @= نشانہ، کھدائی کا بٹن @= فائر (دبائے رکھیں)، رکھنے کا بٹن @= بوسٹ، چھلانگ/جھکنا @= اوپر/نیچے، ہاٹ بار کے خانے پر ٹیپ @= لڑاکا طیارہ/آبدوز۔
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ٹچ اسکرین: کراس ہیئر کی طرف نشانہ لگانے والے فائر اور بوسٹ کے علیحدہ بٹن۔
+Touch players get a controls hint instead of the gamepad one.=ٹچ کھلاڑیوں کو گیم پیڈ کے اشارے کی جگہ کنٹرول کا اشارہ ملتا ہے۔

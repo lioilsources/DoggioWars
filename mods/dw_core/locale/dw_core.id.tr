@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Ganti kontrol: pesawat tempur <-> kapal s
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=KAPAL SELAM: stik kiri @= dorong/geser samping, pandangan @= arah, X @= naik, O @= turun. Manuver dan boost nonaktif.
 FIGHTER: classic flight controls.=PESAWAT TEMPUR: kontrol terbang klasik.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Nyalakan/matikan lampu depan pesawat tempur
+Headlight on.=Lampu depan menyala.
+Headlight off.=Lampu depan mati.
+
+# Music
+Toggle island music=Nyalakan/matikan musik pulau
+Music on.=Musik menyala.
+Music off.=Musik mati.
+SUBMARINE=KAPAL SELAM
+FIGHTER=PESAWAT TEMPUR
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Memperbaiki crash di Android tepat setelah spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musik: setiap bioma pulau punya tema sendiri, dan makhluk punya suara sendiri.
+Shot and impact sounds that depend on the material you hit.=Suara tembakan dan benturan yang bergantung pada material yang kamu kenai.
+Shots bore tunnels; a headlight lights them (/headlight).=Tembakan membor terowongan; lampu depan menerangi terowongan itu (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Makhluk lebih besar, lebih banyak, dan tidak lagi terbang menembus pulau.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, roda mouse) beralih antara pesawat tempur dan kapal selam.
+All changes: /version=Semua perubahan: /version
+Show the game version and what changed=Tampilkan versi game dan apa yang berubah
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Sentuh: joystick kiri @= dorong dan miring, seret @= bidik, tombol gali @= tembak (tahan), tombol pasang @= boost, lompat/mengendap @= naik/turun, ketuk slot hotbar @= pesawat tempur/kapal selam.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Layar sentuh: tombol tembak dan boost khusus yang membidik ke crosshair.
+Touch players get a controls hint instead of the gamepad one.=Pemain sentuh mendapat petunjuk kontrol sebagai ganti petunjuk gamepad.

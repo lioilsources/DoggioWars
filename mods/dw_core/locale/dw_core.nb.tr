@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Bytt styring: jagerfly <-> ubåt
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=UBÅT: venstre spak @= skyvekraft/sidelengs, blikk @= kurs, X @= opp, O @= ned. Triks og boost er slått av.
 FIGHTER: classic flight controls.=JAGERFLY: klassisk flystyring.
 CHECKPOINT @1/@2=SJEKKPUNKT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Slå jagerflyets frontlys av/på
+Headlight on.=Frontlys på.
+Headlight off.=Frontlys av.
+
+# Music
+Toggle island music=Slå øymusikken av/på
+Music on.=Musikk på.
+Music off.=Musikk av.
+SUBMARINE=UBÅT
+FIGHTER=JAGERFLY
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Rettet en krasj på Android rett etter spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musikk: hvert øybiom har sitt eget tema, og skapningene har sine egne lyder.
+Shot and impact sounds that depend on the material you hit.=Skudd- og treffelyder som avhenger av materialet du treffer.
+Shots bore tunnels; a headlight lights them (/headlight).=Skudd borer tunneler; frontlyset lyser dem opp (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Større skapninger, flere av dem, og de flyr ikke lenger gjennom øyer.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, musehjul) bytter mellom jagerfly og ubåt.
+All changes: /version=Alle endringer: /version
+Show the game version and what changed=Vis spillversjonen og hva som er endret
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: venstre joystick @= fremdrift og krengning, dra @= sikt, graveknapp @= skyt (hold), plasseringsknapp @= boost, hopp/snik @= opp/ned, trykk på en hotbar-plass @= jagerfly/ubåt.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Berøringsskjerm: egne knapper for skudd og boost som sikter mot trådkorset.
+Touch players get a controls hint instead of the gamepad one.=Berøringsspillere får et kontrolltips i stedet for gamepad-tipset.

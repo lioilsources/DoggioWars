@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=تبديل التحكم: طائرة مق�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=الغواصة: العصا اليسرى @= دفع/انزلاق جانبي، النظر @= الاتجاه، X @= صعود، O @= هبوط. الحركات والتعزيز متوقفة.
 FIGHTER: classic flight controls.=الطائرة المقاتلة: تحكم طيران كلاسيكي.
 CHECKPOINT @1/@2=نقطة تفتيش @1/@2
+
+# Headlight
+Toggle the fighter's headlight=تشغيل/إيقاف المصباح الأمامي للطائرة المقاتلة
+Headlight on.=المصباح الأمامي يعمل.
+Headlight off.=المصباح الأمامي متوقف.
+
+# Music
+Toggle island music=تشغيل/إيقاف موسيقى الجزر
+Music on.=الموسيقى تعمل.
+Music off.=الموسيقى متوقفة.
+SUBMARINE=الغواصة
+FIGHTER=الطائرة المقاتلة
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=تم إصلاح انهيار على أندرويد مباشرة بعد الظهور (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=الموسيقى: لكل بيئة جزيرة لحنها الخاص، وللمخلوقات أصواتها الخاصة.
+Shot and impact sounds that depend on the material you hit.=أصوات الطلقات والارتطام تعتمد على المادة التي تصيبها.
+Shots bore tunnels; a headlight lights them (/headlight).=الطلقات تحفر الأنفاق، والمصباح الأمامي يضيئها (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=مخلوقات أكبر وأكثر عددًا، ولم تعد تطير عبر الجزر.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB، عجلة الفأرة) تبدّل بين الطائرة المقاتلة والغواصة.
+All changes: /version=كل التغييرات: /version
+Show the game version and what changed=عرض إصدار اللعبة وما تغيّر
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=اللمس: عصا التحكم اليسرى @= الدفع والميلان، السحب @= التصويب، زر الحفر @= إطلاق النار (اضغط مطولًا)، زر الوضع @= التعزيز، القفز/التسلل @= أعلى/أسفل، اضغط على خانة في شريط الأدوات @= الطائرة المقاتلة/الغواصة.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=شاشة اللمس: زرّا إطلاق نار وتعزيز مخصصان يصوّبان نحو مؤشر التصويب.
+Touch players get a controls hint instead of the gamepad one.=لاعبو اللمس يحصلون على تلميح للتحكم بدلًا من تلميح يد التحكم.

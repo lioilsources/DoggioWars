@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Cambia controlli: caccia <-> sottomarino
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SOTTOMARINO: levetta sinistra @= spinta/spostamento laterale, sguardo @= rotta, X @= su, O @= giù. Acrobazie e boost disattivati.
 FIGHTER: classic flight controls.=CACCIA: controlli di volo classici.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Attiva/disattiva il faro del caccia
+Headlight on.=Faro acceso.
+Headlight off.=Faro spento.
+
+# Music
+Toggle island music=Attiva/disattiva la musica delle isole
+Music on.=Musica attiva.
+Music off.=Musica disattivata.
+SUBMARINE=SOTTOMARINO
+FIGHTER=CACCIA
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Corretto un crash su Android subito dopo lo spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musica: ogni bioma d'isola ha il suo tema e le creature hanno i loro suoni.
+Shot and impact sounds that depend on the material you hit.=Suoni di sparo e di impatto che dipendono dal materiale colpito.
+Shots bore tunnels; a headlight lights them (/headlight).=I colpi scavano tunnel; un faro li illumina (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Creature più grandi, più numerose e che non attraversano più le isole in volo.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, rotellina del mouse) passano da caccia a sottomarino.
+All changes: /version=Tutte le modifiche: /version
+Show the game version and what changed=Mostra la versione del gioco e cosa è cambiato
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: joystick sinistro @= spinta e inclinazione, trascinare @= mirare, pulsante scava @= sparare (tieni premuto), pulsante piazza @= boost, salto/accovacciarsi @= su/giù, tocca uno slot della barra @= caccia/sottomarino.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Touchscreen: pulsanti dedicati per sparo e boost che mirano al mirino.
+Touch players get a controls hint instead of the gamepad one.=I giocatori touch ricevono un suggerimento sui controlli al posto di quello del gamepad.

@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=ନିୟନ୍ତ୍ରଣ ବଦଳା�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ବୁଡ଼ାଜାହାଜ: ବାମ ଷ୍ଟିକ @= ଠେଲା/ପାର୍ଶ୍ୱକୁ ଘୁଞ୍ଚିବା, ଦୃଷ୍ଟି @= ଦିଗ, X @= ଉପରକୁ, O @= ତଳକୁ। କସରତ ଓ ବୁଷ୍ଟ ବନ୍ଦ।
 FIGHTER: classic flight controls.=ଯୁଦ୍ଧବିମାନ: କ୍ଲାସିକ ଉଡ଼ାଣ ନିୟନ୍ତ୍ରଣ।
 CHECKPOINT @1/@2=ଚେକପଏଣ୍ଟ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=ଯୁଦ୍ଧବିମାନର ହେଡଲାଇଟ୍ ଚାଲୁ/ବନ୍ଦ କରନ୍ତୁ
+Headlight on.=ହେଡଲାଇଟ୍ ଚାଲୁ।
+Headlight off.=ହେଡଲାଇଟ୍ ବନ୍ଦ।
+
+# Music
+Toggle island music=ଦ୍ୱୀପର ସଙ୍ଗୀତ ଚାଲୁ/ବନ୍ଦ କରନ୍ତୁ
+Music on.=ସଙ୍ଗୀତ ଚାଲୁ।
+Music off.=ସଙ୍ଗୀତ ବନ୍ଦ।
+SUBMARINE=ବୁଡ଼ାଜାହାଜ
+FIGHTER=ଯୁଦ୍ଧବିମାନ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=ସ୍ପନ୍ ହେବା ପରେ ତୁରନ୍ତ Android ରେ ହେଉଥିବା କ୍ରାଶ୍ ଠିକ୍ କରାଗଲା (Invalid vector coordinate y)।
+Music: every island biome has its own theme, creatures have their own sounds.=ସଙ୍ଗୀତ: ପ୍ରତ୍ୟେକ ଦ୍ୱୀପ ବାୟୋମର ନିଜସ୍ୱ ସୁର ଅଛି ଏବଂ ଜୀବମାନଙ୍କର ନିଜସ୍ୱ ଶବ୍ଦ ଅଛି।
+Shot and impact sounds that depend on the material you hit.=ଆପଣ ଯେଉଁ ପଦାର୍ଥକୁ ମାରନ୍ତି ତାହା ଉପରେ ନିର୍ଭର କରି ଗୁଳି ଓ ଆଘାତର ଶବ୍ଦ।
+Shots bore tunnels; a headlight lights them (/headlight).=ଗୁଳି ସୁଡ଼ଙ୍ଗ ଖୋଳେ; ହେଡଲାଇଟ୍ ସେଗୁଡ଼ିକୁ ଆଲୋକିତ କରେ (/headlight)।
+Bigger creatures, more of them, no longer flying through islands.=ବଡ଼ ଜୀବ, ଅଧିକ ସଂଖ୍ୟାରେ, ଏବଂ ଆଉ ଦ୍ୱୀପ ଭିତର ଦେଇ ଉଡ଼ନ୍ତି ନାହିଁ।
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, ମାଉସ୍ ଚକ) ଯୁଦ୍ଧବିମାନ ଓ ବୁଡ଼ାଜାହାଜ ମଧ୍ୟରେ ବଦଳାଏ।
+All changes: /version=ସମସ୍ତ ପରିବର୍ତ୍ତନ: /version
+Show the game version and what changed=ଖେଳର ସଂସ୍କରଣ ଓ କ'ଣ ବଦଳିଛି ଦେଖାନ୍ତୁ
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ଟଚ୍: ବାମ ଜୟଷ୍ଟିକ୍ @= ଥ୍ରଷ୍ଟ ଓ ଢଳା, ଟାଣିବା @= ଲକ୍ଷ୍ୟ, ଖୋଳିବା ବଟନ୍ @= ଗୁଳି (ଦବାଇ ରଖନ୍ତୁ), ରଖିବା ବଟନ୍ @= ବୁଷ୍ଟ, ଡିଆଁ/ନଇଁବା @= ଉପର/ତଳ, ହଟବାର୍ ଘରେ ଟ୍ୟାପ୍ @= ଯୁଦ୍ଧବିମାନ/ବୁଡ଼ାଜାହାଜ।
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ଟଚ୍‌ସ୍କ୍ରିନ୍: କ୍ରସହେୟାର ଆଡ଼କୁ ଲକ୍ଷ୍ୟ କରୁଥିବା ଗୁଳି ଓ ବୁଷ୍ଟ ପାଇଁ ଅଲଗା ବଟନ୍।
+Touch players get a controls hint instead of the gamepad one.=ଟଚ୍ ଖେଳାଳିମାନେ ଗେମପ୍ୟାଡ୍ ସୂଚନା ବଦଳରେ ନିୟନ୍ତ୍ରଣ ସୂଚନା ପାଆନ୍ତି।

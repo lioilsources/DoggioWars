@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=नियंत्रण बदला: �
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=पाणबुडी: डावी स्टिक @= जोर/बाजूला सरकणे, नजर @= दिशा, X @= वर, O @= खाली. कसरती आणि बूस्ट बंद आहेत.
 FIGHTER: classic flight controls.=लढाऊ विमान: क्लासिक उड्डाण नियंत्रणे.
 CHECKPOINT @1/@2=चेकपॉइंट @1/@2
+
+# Headlight
+Toggle the fighter's headlight=लढाऊ विमानाची हेडलाइट चालू/बंद करा
+Headlight on.=हेडलाइट चालू.
+Headlight off.=हेडलाइट बंद.
+
+# Music
+Toggle island music=बेटांचे संगीत चालू/बंद करा
+Music on.=संगीत चालू.
+Music off.=संगीत बंद.
+SUBMARINE=पाणबुडी
+FIGHTER=लढाऊ विमान
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=स्पॉन झाल्यावर लगेच Android वर होणारा क्रॅश दुरुस्त केला (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=संगीत: प्रत्येक बेट बायोमची स्वतःची धून आहे आणि प्राण्यांचे स्वतःचे आवाज आहेत.
+Shot and impact sounds that depend on the material you hit.=तुम्ही ज्या पदार्थावर मारता त्यानुसार गोळी आणि आघाताचे आवाज.
+Shots bore tunnels; a headlight lights them (/headlight).=गोळ्या बोगदे खणतात; हेडलाइट त्यांना उजळवते (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=मोठे प्राणी, जास्त संख्येने, आणि ते आता बेटांमधून उडत नाहीत.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, माउस व्हील) लढाऊ विमान आणि पाणबुडी यांच्यात बदलतात.
+All changes: /version=सर्व बदल: /version
+Show the game version and what changed=खेळाची आवृत्ती आणि काय बदलले ते दाखवा
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=स्पर्श: डावा जॉयस्टिक @= थ्रस्ट आणि झुकाव, ओढणे @= नेम, खणण्याचे बटण @= गोळीबार (दाबून ठेवा), ठेवण्याचे बटण @= बूस्ट, उडी/वाकणे @= वर/खाली, हॉटबारच्या खान्यावर टॅप @= लढाऊ विमान/पाणबुडी.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=टचस्क्रीन: क्रॉसहेअरवर नेम धरणारी गोळीबार आणि बूस्टसाठी स्वतंत्र बटणे.
+Touch players get a controls hint instead of the gamepad one.=टच खेळाडूंना गेमपॅडच्या सूचनेऐवजी नियंत्रण सूचना मिळते.

@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Tukar kawalan: jet pejuang <-> kapal sela
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=KAPAL SELAM: batang kiri @= tujahan/gerak ke sisi, pandangan @= arah, X @= naik, O @= turun. Aksi dan boost dimatikan.
 FIGHTER: classic flight controls.=JET PEJUANG: kawalan penerbangan klasik.
 CHECKPOINT @1/@2=PUSAT PEMERIKSAAN @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Hidup/matikan lampu depan jet pejuang
+Headlight on.=Lampu depan dihidupkan.
+Headlight off.=Lampu depan dimatikan.
+
+# Music
+Toggle island music=Hidup/matikan muzik pulau
+Music on.=Muzik dihidupkan.
+Music off.=Muzik dimatikan.
+SUBMARINE=KAPAL SELAM
+FIGHTER=JET PEJUANG
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Membetulkan ranap di Android sejurus selepas spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Muzik: setiap biom pulau mempunyai temanya sendiri, dan makhluk mempunyai bunyi sendiri.
+Shot and impact sounds that depend on the material you hit.=Bunyi tembakan dan hentaman yang bergantung pada bahan yang anda kenai.
+Shots bore tunnels; a headlight lights them (/headlight).=Tembakan menebuk terowong; lampu depan menerangi terowong itu (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Makhluk lebih besar, lebih ramai, dan tidak lagi terbang menembusi pulau.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, roda tetikus) bertukar antara jet pejuang dan kapal selam.
+All changes: /version=Semua perubahan: /version
+Show the game version and what changed=Papar versi permainan dan apa yang berubah
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Sentuh: bidai kiri @= tujahan dan condong, seret @= sasar, butang gali @= tembak (tahan), butang letak @= dorongan, lompat/mengendap @= naik/turun, ketik slot hotbar @= jet pejuang/kapal selam.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Skrin sentuh: butang tembak dan dorongan khas yang menyasar ke silang bidik.
+Touch players get a controls hint instead of the gamepad one.=Pemain sentuh mendapat petunjuk kawalan menggantikan petunjuk gamepad.

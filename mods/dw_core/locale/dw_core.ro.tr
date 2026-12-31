@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Schimbă controalele: avion <-> submarin
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SUBMARIN: maneta stângă @= tracțiune/deplasare laterală, privire @= direcție, X @= sus, O @= jos. Acrobațiile și boostul sunt oprite.
 FIGHTER: classic flight controls.=AVION: controale de zbor clasice.
 CHECKPOINT @1/@2=PUNCT DE CONTROL @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Pornește/oprește farul avionului
+Headlight on.=Far pornit.
+Headlight off.=Far oprit.
+
+# Music
+Toggle island music=Pornește/oprește muzica insulelor
+Music on.=Muzică pornită.
+Music off.=Muzică oprită.
+SUBMARINE=SUBMARIN
+FIGHTER=AVION
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Remediat un crash pe Android imediat după apariție (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Muzică: fiecare biom de insulă are tema lui, iar creaturile au sunetele lor.
+Shot and impact sounds that depend on the material you hit.=Sunete de foc și de impact care depind de materialul lovit.
+Shots bore tunnels; a headlight lights them (/headlight).=Gloanțele sapă tunele; farul le luminează (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Creaturi mai mari, mai multe și care nu mai zboară prin insule.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, rotița mouse-ului) comută între avion și submarin.
+All changes: /version=Toate modificările: /version
+Show the game version and what changed=Arată versiunea jocului și ce s-a schimbat
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: joystick stânga @= tracțiune și înclinare, tragere @= țintire, butonul de săpat @= foc (ține apăsat), butonul de plasat @= boost, săritură/aplecare @= sus/jos, atinge un slot din hotbar @= avion/submarin.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Ecran tactil: butoane dedicate pentru foc și boost care țintesc spre reticul.
+Touch players get a controls hint instead of the gamepad one.=Jucătorii touch primesc un indiciu despre controale în loc de cel pentru gamepad.

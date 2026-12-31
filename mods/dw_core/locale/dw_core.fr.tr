@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Changer de commandes : avion de chasse <-
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SOUS-MARIN : stick gauche @= poussée/déplacement latéral, regard @= cap, X @= monter, O @= descendre. Figures et boost désactivés.
 FIGHTER: classic flight controls.=AVION DE CHASSE : commandes de vol classiques.
 CHECKPOINT @1/@2=POINT DE PASSAGE @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Allume/éteint le phare de l'avion de chasse
+Headlight on.=Phare allumé.
+Headlight off.=Phare éteint.
+
+# Music
+Toggle island music=Active/désactive la musique des îles
+Music on.=Musique activée.
+Music off.=Musique désactivée.
+SUBMARINE=SOUS-MARIN
+FIGHTER=AVION DE CHASSE
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Correction d'un plantage sur Android juste après l'apparition (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musique : chaque biome d'île a son propre thème, et les créatures ont leurs propres sons.
+Shot and impact sounds that depend on the material you hit.=Sons de tir et d'impact qui dépendent du matériau touché.
+Shots bore tunnels; a headlight lights them (/headlight).=Les tirs creusent des tunnels ; un phare les éclaire (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Des créatures plus grandes, plus nombreuses, qui ne traversent plus les îles en volant.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, molette de la souris) basculent entre avion de chasse et sous-marin.
+All changes: /version=Tous les changements : /version
+Show the game version and what changed=Affiche la version du jeu et ce qui a changé
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Tactile : joystick gauche @= poussée et inclinaison, glisser @= viser, bouton creuser @= tirer (maintenir), bouton poser @= boost, saut/accroupi @= haut/bas, toucher un emplacement de la barre @= avion de chasse/sous-marin.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Écran tactile : boutons dédiés au tir et au boost qui visent le réticule.
+Touch players get a controls hint instead of the gamepad one.=Les joueurs tactiles reçoivent une aide sur les commandes au lieu de celle de la manette.

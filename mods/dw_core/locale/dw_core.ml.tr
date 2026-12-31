@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=നിയന്ത്രണം മാറ�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=അന്തർവാഹിനി: ഇടത് സ്റ്റിക്ക് @= തള്ളൽ/വശത്തേക്ക് നീങ്ങൽ, നോട്ടം @= ദിശ, X @= മുകളിലേക്ക്, O @= താഴേക്ക്. അഭ്യാസങ്ങളും ബൂസ്റ്റും ഓഫാണ്.
 FIGHTER: classic flight controls.=യുദ്ധവിമാനം: പരമ്പരാഗത പറക്കൽ നിയന്ത്രണങ്ങൾ.
 CHECKPOINT @1/@2=ചെക്ക്‌പോയിന്റ് @1/@2
+
+# Headlight
+Toggle the fighter's headlight=യുദ്ധവിമാനത്തിന്റെ ഹെഡ്‌ലൈറ്റ് ഓൺ/ഓഫ് ചെയ്യുക
+Headlight on.=ഹെഡ്‌ലൈറ്റ് ഓൺ.
+Headlight off.=ഹെഡ്‌ലൈറ്റ് ഓഫ്.
+
+# Music
+Toggle island music=ദ്വീപ് സംഗീതം ഓൺ/ഓഫ് ചെയ്യുക
+Music on.=സംഗീതം ഓൺ.
+Music off.=സംഗീതം ഓഫ്.
+SUBMARINE=അന്തർവാഹിനി
+FIGHTER=യുദ്ധവിമാനം
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=സ്പോൺ ചെയ്ത ഉടൻ Android-ൽ സംഭവിച്ചിരുന്ന ക്രാഷ് പരിഹരിച്ചു (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=സംഗീതം: ഓരോ ദ്വീപ് ബയോമിനും സ്വന്തം തീം ഉണ്ട്, ജീവികൾക്ക് സ്വന്തം ശബ്ദങ്ങളും.
+Shot and impact sounds that depend on the material you hit.=നിങ്ങൾ അടിക്കുന്ന വസ്തുവിനെ ആശ്രയിച്ചുള്ള വെടിയുടെയും ഇടിയുടെയും ശബ്ദങ്ങൾ.
+Shots bore tunnels; a headlight lights them (/headlight).=വെടിയുണ്ടകൾ തുരങ്കം തുരക്കുന്നു; ഹെഡ്‌ലൈറ്റ് അവയെ പ്രകാശിപ്പിക്കുന്നു (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=വലിയ ജീവികൾ, കൂടുതൽ എണ്ണം, ഇനി ദ്വീപുകളിലൂടെ പറക്കില്ല.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, മൗസ് വീൽ) യുദ്ധവിമാനവും അന്തർവാഹിനിയും തമ്മിൽ മാറ്റുന്നു.
+All changes: /version=എല്ലാ മാറ്റങ്ങളും: /version
+Show the game version and what changed=ഗെയിം പതിപ്പും മാറിയതും കാണിക്കുക
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=ടച്ച്: ഇടത് ജോയ്സ്റ്റിക്ക് @= ത്രസ്റ്റും ചരിവും, വലിച്ചിടൽ @= ലക്ഷ്യം, കുഴിക്കൽ ബട്ടൺ @= വെടി (അമർത്തിപ്പിടിക്കുക), വെക്കൽ ബട്ടൺ @= ബൂസ്റ്റ്, ചാട്ടം/കുനിയൽ @= മുകളിലേക്ക്/താഴേക്ക്, ഹോട്ട്ബാർ സ്ലോട്ടിൽ ടാപ്പ് @= യുദ്ധവിമാനം/അന്തർവാഹിനി.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=ടച്ച്‌സ്ക്രീൻ: ക്രോസ്‌ഹെയറിലേക്ക് ലക്ഷ്യം വയ്ക്കുന്ന വെടിക്കും ബൂസ്റ്റിനുമുള്ള പ്രത്യേക ബട്ടണുകൾ.
+Touch players get a controls hint instead of the gamepad one.=ടച്ച് കളിക്കാർക്ക് ഗെയിംപാഡ് സൂചനയ്ക്ക് പകരം നിയന്ത്രണ സൂചന ലഭിക്കും.

@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Prepnúť ovládanie: stíhačka <-> pono
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=PONORKA: ľavá páčka @= ťah/úkrok, pohľad @= kurz, X @= hore, O @= dole. Triky a boost vypnuté.
 FIGHTER: classic flight controls.=STÍHAČKA: klasické letecké ovládanie.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Zapne/vypne svetlomet stíhačky
+Headlight on.=Svetlomet zapnutý.
+Headlight off.=Svetlomet vypnutý.
+
+# Music
+Toggle island music=Zapne/vypne hudbu ostrovov
+Music on.=Hudba zapnutá.
+Music off.=Hudba vypnutá.
+SUBMARINE=PONORKA
+FIGHTER=STÍHAČKA
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Opravený pád na Androide hneď po spawne (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Hudba: každý biom ostrova má svoju tému, bytosti majú vlastné zvuky.
+Shot and impact sounds that depend on the material you hit.=Zvuk výstrelu a zásahov podľa materiálu, do ktorého sa trafíš.
+Shots bore tunnels; a headlight lights them (/headlight).=Strely prevrtávajú tunely, svetlomet ich osvetlí (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Väčšie bytosti, viac ich a už nelietajú cez ostrovy.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, koliesko myši) prepína stíhačku a ponorku.
+All changes: /version=Všetky zmeny: /version
+Show the game version and what changed=Ukáže verziu hry a čo sa zmenilo
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dotyk: ľavý joystick @= ťah a náklon, ťahanie @= mierenie, tlačidlo ťažiť @= streľba (držať), tlačidlo klásť @= boost, skok/plíženie @= hore/dole, ťuknutie na slot hotbaru @= stíhačka/ponorka.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Dotyková obrazovka: samostatné tlačidlá na streľbu a boost, ktoré mieria na zameriavač.
+Touch players get a controls hint instead of the gamepad one.=Hráči s dotykom dostanú nápovedu k ovládaniu namiesto nápovedy ku gamepadu.

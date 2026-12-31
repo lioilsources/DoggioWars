@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=నియంత్రణలు మార�
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=జలాంతర్గామి: ఎడమ స్టిక్ @= థ్రస్ట్/పక్కకు జరగడం, చూపు @= దిశ, X @= పైకి, O @= కిందికి. విన్యాసాలు, బూస్ట్ ఆఫ్‌లో ఉన్నాయి.
 FIGHTER: classic flight controls.=యుద్ధ విమానం: సాంప్రదాయ ఎగురు నియంత్రణలు.
 CHECKPOINT @1/@2=చెక్‌పాయింట్ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=యుద్ధ విమానం హెడ్‌లైట్ ఆన్/ఆఫ్ చేయండి
+Headlight on.=హెడ్‌లైట్ ఆన్.
+Headlight off.=హెడ్‌లైట్ ఆఫ్.
+
+# Music
+Toggle island music=దీవి సంగీతం ఆన్/ఆఫ్ చేయండి
+Music on.=సంగీతం ఆన్.
+Music off.=సంగీతం ఆఫ్.
+SUBMARINE=జలాంతర్గామి
+FIGHTER=యుద్ధ విమానం
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=స్పాన్ అయిన వెంటనే Android‌లో జరిగే క్రాష్ సరిచేయబడింది (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=సంగీతం: ప్రతి దీవి బయోమ్‌కు దాని సొంత థీమ్ ఉంది, జీవులకు వాటి సొంత శబ్దాలు ఉన్నాయి.
+Shot and impact sounds that depend on the material you hit.=మీరు కొట్టే పదార్థాన్ని బట్టి మారే కాల్పులు మరియు తాకిడి శబ్దాలు.
+Shots bore tunnels; a headlight lights them (/headlight).=తూటాలు సొరంగాలు తవ్వుతాయి; హెడ్‌లైట్ వాటిని వెలిగిస్తుంది (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=పెద్ద జీవులు, ఎక్కువ సంఖ్యలో, ఇకపై దీవుల గుండా ఎగరవు.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, మౌస్ వీల్) యుద్ధ విమానం మరియు జలాంతర్గామి మధ్య మారుస్తాయి.
+All changes: /version=అన్ని మార్పులు: /version
+Show the game version and what changed=ఆట వెర్షన్ మరియు ఏమి మారిందో చూపండి
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=టచ్: ఎడమ జాయ్‌స్టిక్ @= థ్రస్ట్ మరియు వాలు, లాగడం @= గురిపెట్టడం, తవ్వే బటన్ @= కాల్చడం (నొక్కి ఉంచండి), ఉంచే బటన్ @= బూస్ట్, దూకు/వంగు @= పైకి/కిందకి, హాట్‌బార్ స్లాట్‌పై ట్యాప్ @= యుద్ధ విమానం/జలాంతర్గామి.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=టచ్‌స్క్రీన్: క్రాస్‌హెయిర్ వైపు గురిపెట్టే కాల్పులు మరియు బూస్ట్ కోసం ప్రత్యేక బటన్లు.
+Touch players get a controls hint instead of the gamepad one.=టచ్ ఆటగాళ్లకు గేమ్‌ప్యాడ్ సూచనకు బదులుగా నియంత్రణ సూచన వస్తుంది.

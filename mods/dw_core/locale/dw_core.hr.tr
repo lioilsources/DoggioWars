@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Promijeni upravljanje: lovac <-> podmorni
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=PODMORNICA: lijeva palica @= potisak/bočni pomak, pogled @= smjer, X @= gore, O @= dolje. Manevri i boost su isključeni.
 FIGHTER: classic flight controls.=LOVAC: klasično upravljanje letom.
 CHECKPOINT @1/@2=KONTROLNA TOČKA @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Uključi/isključi far lovca
+Headlight on.=Far uključen.
+Headlight off.=Far isključen.
+
+# Music
+Toggle island music=Uključi/isključi glazbu otoka
+Music on.=Glazba uključena.
+Music off.=Glazba isključena.
+SUBMARINE=PODMORNICA
+FIGHTER=LOVAC
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Ispravljen pad na Androidu odmah nakon stvaranja (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Glazba: svaki biom otoka ima svoju temu, a stvorenja imaju svoje zvukove.
+Shot and impact sounds that depend on the material you hit.=Zvukovi pucnja i udara ovise o materijalu koji pogodiš.
+Shots bore tunnels; a headlight lights them (/headlight).=Meci buše tunele; far ih osvjetljava (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Veća stvorenja, više njih, i više ne lete kroz otoke.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, kotačić miša) prebacuju između lovca i podmornice.
+All changes: /version=Sve promjene: /version
+Show the game version and what changed=Prikaži verziju igre i što se promijenilo
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dodir: lijevi joystick @= potisak i nagib, povlačenje @= ciljanje, gumb kopanja @= pucanje (drži), gumb postavljanja @= boost, skok/šuljanje @= gore/dolje, dodir na mjesto u traci @= lovac/podmornica.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Zaslon osjetljiv na dodir: zasebni gumbi za pucanje i boost koji ciljaju na nišan.
+Touch players get a controls hint instead of the gamepad one.=Igrači na dodir dobivaju savjet o upravljanju umjesto savjeta za gamepad.

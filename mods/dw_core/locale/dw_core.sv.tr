@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Byt styrning: stridsflygplan <-> ubåt
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=UBÅT: vänster spak @= dragkraft/sidled, blick @= kurs, X @= upp, O @= ner. Trick och boost är avstängda.
 FIGHTER: classic flight controls.=STRIDSFLYGPLAN: klassisk flygstyrning.
 CHECKPOINT @1/@2=KONTROLLPUNKT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Slå på/av stridsflygplanets strålkastare
+Headlight on.=Strålkastare på.
+Headlight off.=Strålkastare av.
+
+# Music
+Toggle island music=Slå på/av ömusiken
+Music on.=Musik på.
+Music off.=Musik av.
+SUBMARINE=UBÅT
+FIGHTER=STRIDSFLYGPLAN
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Åtgärdade en krasch på Android direkt efter spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musik: varje ö-biom har sitt eget tema och varelserna har egna ljud.
+Shot and impact sounds that depend on the material you hit.=Skott- och träffljud som beror på materialet du träffar.
+Shots bore tunnels; a headlight lights them (/headlight).=Skott borrar tunnlar; en strålkastare lyser upp dem (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Större varelser, fler av dem, och de flyger inte längre genom öar.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, mushjul) växlar mellan stridsflygplan och ubåt.
+All changes: /version=Alla ändringar: /version
+Show the game version and what changed=Visa spelets version och vad som ändrats
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: vänster joystick @= dragkraft och lutning, dra @= sikta, grävknapp @= skjut (håll), placeringsknapp @= boost, hopp/smyg @= upp/ned, tryck på en hotbar-plats @= stridsflygplan/ubåt.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Pekskärm: egna knappar för skott och boost som siktar mot hårkorset.
+Touch players get a controls hint instead of the gamepad one.=Pekskärmsspelare får en kontrollhjälp i stället för gamepad-hjälpen.

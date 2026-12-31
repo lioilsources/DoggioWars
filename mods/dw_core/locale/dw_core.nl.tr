@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Besturing wisselen: gevechtsvliegtuig <->
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=ONDERZEEËR: linkerstick @= stuwkracht/zijwaarts, kijken @= koers, X @= omhoog, O @= omlaag. Stunts en boost staan uit.
 FIGHTER: classic flight controls.=GEVECHTSVLIEGTUIG: klassieke vliegbesturing.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Koplamp van het gevechtsvliegtuig aan/uit
+Headlight on.=Koplamp aan.
+Headlight off.=Koplamp uit.
+
+# Music
+Toggle island music=Eilandmuziek aan/uit
+Music on.=Muziek aan.
+Music off.=Muziek uit.
+SUBMARINE=ONDERZEEËR
+FIGHTER=GEVECHTSVLIEGTUIG
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Crash op Android direct na het spawnen opgelost (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Muziek: elk eilandbioom heeft een eigen thema en wezens hebben eigen geluiden.
+Shot and impact sounds that depend on the material you hit.=Schot- en inslaggeluiden die afhangen van het materiaal dat je raakt.
+Shots bore tunnels; a headlight lights them (/headlight).=Schoten boren tunnels; een koplamp verlicht ze (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Grotere wezens, meer ervan, en ze vliegen niet meer door eilanden heen.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, muiswiel) wisselen tussen gevechtsvliegtuig en onderzeeër.
+All changes: /version=Alle wijzigingen: /version
+Show the game version and what changed=Toont de spelversie en wat er is veranderd
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: linker joystick @= stuwkracht en rolling, slepen @= richten, graafknop @= schieten (vasthouden), plaatsknop @= boost, springen/sluipen @= omhoog/omlaag, tik op een hotbar-vak @= gevechtsvliegtuig/onderzeeër.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Touchscreen: aparte knoppen voor schieten en boost die op het richtkruis mikken.
+Touch players get a controls hint instead of the gamepad one.=Touchspelers krijgen een besturingshint in plaats van de gamepadhint.

@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Vaihda ohjaus: hävittäjä <-> sukellusv
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=SUKELLUSVENE: vasen sauva @= työntö/sivuttaisliike, katse @= suunta, X @= ylös, O @= alas. Temput ja boost pois päältä.
 FIGHTER: classic flight controls.=HÄVITTÄJÄ: perinteinen lento-ohjaus.
 CHECKPOINT @1/@2=TARKISTUSPISTE @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Hävittäjän ajovalo päälle/pois
+Headlight on.=Ajovalo päällä.
+Headlight off.=Ajovalo pois.
+
+# Music
+Toggle island music=Saarten musiikki päälle/pois
+Music on.=Musiikki päällä.
+Music off.=Musiikki pois.
+SUBMARINE=SUKELLUSVENE
+FIGHTER=HÄVITTÄJÄ
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Korjattu Androidin kaatuminen heti spawnin jälkeen (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musiikki: jokaisella saaribiomilla on oma teemansa, ja olennoilla on omat äänensä.
+Shot and impact sounds that depend on the material you hit.=Laukaus- ja osumaäänet riippuvat osumasi materiaalista.
+Shots bore tunnels; a headlight lights them (/headlight).=Laukaukset porautuvat tunneleita; ajovalo valaisee ne (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Isompia olentoja, enemmän niitä, eivätkä ne enää lennä saarten läpi.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, hiiren rulla) vaihtavat hävittäjän ja sukellusveneen välillä.
+All changes: /version=Kaikki muutokset: /version
+Show the game version and what changed=Näyttää pelin version ja mitä on muuttunut
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Kosketus: vasen joystick @= työntö ja kallistus, vetäminen @= tähtäys, kaivupainike @= ammu (pidä), asetuspainike @= boost, hyppy/hiipiminen @= ylös/alas, napauta pikapalkin paikkaa @= hävittäjä/sukellusvene.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Kosketusnäyttö: omat ammu- ja boost-painikkeet, jotka tähtäävät tähtäimeen.
+Touch players get a controls hint instead of the gamepad one.=Kosketuspelaajat saavat ohjausvihjeen gamepad-vihjeen sijaan.

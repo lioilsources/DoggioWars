@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Preklopi upravljanje: lovsko letalo <-> p
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=PODMORNICA: leva palica @= potisk/bočni premik, pogled @= smer, X @= gor, O @= dol. Figure in boost so izklopljeni.
 FIGHTER: classic flight controls.=LOVSKO LETALO: klasično upravljanje leta.
 CHECKPOINT @1/@2=KONTROLNA TOČKA @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Vklopi/izklopi žaromet lovskega letala
+Headlight on.=Žaromet vklopljen.
+Headlight off.=Žaromet izklopljen.
+
+# Music
+Toggle island music=Vklopi/izklopi glasbo otokov
+Music on.=Glasba vklopljena.
+Music off.=Glasba izklopljena.
+SUBMARINE=PODMORNICA
+FIGHTER=LOVSKO LETALO
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Odpravljena zrušitev na Androidu takoj po pojavitvi (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Glasba: vsak biom otoka ima svojo temo, bitja pa svoje zvoke.
+Shot and impact sounds that depend on the material you hit.=Zvoki strelov in zadetkov so odvisni od materiala, ki ga zadaneš.
+Shots bore tunnels; a headlight lights them (/headlight).=Streli vrtajo tunele, žaromet pa jih osvetli (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Večja bitja, več jih je in ne letijo več skozi otoke.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, kolesce miške) preklapljata med lovskim letalom in podmornico.
+All changes: /version=Vse spremembe: /version
+Show the game version and what changed=Prikaže različico igre in kaj se je spremenilo
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Dotik: levi joystick @= potisk in nagib, vlečenje @= ciljanje, gumb za kopanje @= streljanje (drži), gumb za postavljanje @= pospešek, skok/plazenje @= gor/dol, dotik mesta v vrstici @= lovsko letalo/podmornica.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Zaslon na dotik: ločena gumba za streljanje in pospešek, ki ciljata v nišan.
+Touch players get a controls hint instead of the gamepad one.=Igralci na dotik dobijo namig za upravljanje namesto namiga za igralni plošček.

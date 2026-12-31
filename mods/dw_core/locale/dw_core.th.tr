@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=สลับการควบคุม: 
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=เรือดำน้ำ: ก้านซ้าย @= แรงขับ/เลื่อนข้าง, การมอง @= ทิศทาง, X @= ขึ้น, O @= ลง ปิดท่าผาดโผนและบูสต์
 FIGHTER: classic flight controls.=เครื่องบินขับไล่: การควบคุมการบินแบบคลาสสิก
 CHECKPOINT @1/@2=จุดตรวจ @1/@2
+
+# Headlight
+Toggle the fighter's headlight=เปิด/ปิดไฟหน้าของเครื่องบินขับไล่
+Headlight on.=ไฟหน้า เปิด
+Headlight off.=ไฟหน้า ปิด
+
+# Music
+Toggle island music=เปิด/ปิดเพลงบนเกาะ
+Music on.=เพลง เปิด
+Music off.=เพลง ปิด
+SUBMARINE=เรือดำน้ำ
+FIGHTER=เครื่องบินขับไล่
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=แก้ไขการแครชบน Android ทันทีหลังเกิดในเกม (Invalid vector coordinate y)
+Music: every island biome has its own theme, creatures have their own sounds.=เพลง: ไบโอมของเกาะแต่ละแห่งมีธีมเป็นของตัวเอง และสิ่งมีชีวิตก็มีเสียงของตัวเอง
+Shot and impact sounds that depend on the material you hit.=เสียงยิงและเสียงกระทบที่ขึ้นอยู่กับวัสดุที่คุณยิงโดน
+Shots bore tunnels; a headlight lights them (/headlight).=กระสุนเจาะอุโมงค์ได้ และไฟหน้าจะส่องสว่างในอุโมงค์ (/headlight)
+Bigger creatures, more of them, no longer flying through islands.=สิ่งมีชีวิตตัวใหญ่ขึ้น มีมากขึ้น และไม่บินทะลุเกาะอีกต่อไป
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, ล้อเมาส์) สลับระหว่างเครื่องบินขับไล่และเรือดำน้ำ
+All changes: /version=การเปลี่ยนแปลงทั้งหมด: /version
+Show the game version and what changed=แสดงเวอร์ชันของเกมและสิ่งที่เปลี่ยนไป
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=สัมผัส: จอยสติ๊กซ้าย @= แรงขับและการเอียง, ลากนิ้ว @= เล็ง, ปุ่มขุด @= ยิง (กดค้าง), ปุ่มวาง @= บูสต์, กระโดด/ย่อ @= ขึ้น/ลง, แตะช่องแถบด่วน @= เครื่องบินขับไล่/เรือดำน้ำ
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=หน้าจอสัมผัส: ปุ่มยิงและบูสต์โดยเฉพาะที่เล็งไปยังเป้าเล็ง
+Touch players get a controls hint instead of the gamepad one.=ผู้เล่นแบบสัมผัสจะได้รับคำใบ้การควบคุมแทนคำใบ้ของเกมแพด

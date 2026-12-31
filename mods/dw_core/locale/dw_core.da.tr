@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=Skift styring: kampfly <-> ubåd
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=UBÅD: venstre stick @= fremdrift/sidelæns, blik @= kurs, X @= op, O @= ned. Tricks og boost er slået fra.
 FIGHTER: classic flight controls.=KAMPFLY: klassisk flystyring.
 CHECKPOINT @1/@2=CHECKPOINT @1/@2
+
+# Headlight
+Toggle the fighter's headlight=Tænd/sluk kampflyets forlygte
+Headlight on.=Forlygte tændt.
+Headlight off.=Forlygte slukket.
+
+# Music
+Toggle island music=Tænd/sluk øernes musik
+Music on.=Musik tændt.
+Music off.=Musik slukket.
+SUBMARINE=UBÅD
+FIGHTER=KAMPFLY
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=Rettet et nedbrud på Android lige efter spawn (Invalid vector coordinate y).
+Music: every island biome has its own theme, creatures have their own sounds.=Musik: hver ø-biom har sit eget tema, og skabningerne har deres egne lyde.
+Shot and impact sounds that depend on the material you hit.=Skud- og slaglyde, der afhænger af materialet, du rammer.
+Shots bore tunnels; a headlight lights them (/headlight).=Skud borer tunneler; en forlygte lyser dem op (/headlight).
+Bigger creatures, more of them, no longer flying through islands.=Større skabninger, flere af dem, og de flyver ikke længere gennem øer.
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1 (RB/LB, musehjul) skifter mellem kampfly og ubåd.
+All changes: /version=Alle ændringer: /version
+Show the game version and what changed=Vis spillets version og hvad der er ændret
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=Touch: venstre joystick @= fremdrift og krængning, træk @= sigt, graveknap @= skyd (hold), placeringsknap @= boost, hop/snig @= op/ned, tryk på en hotbar-plads @= kampfly/ubåd.
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=Touchskærm: egne knapper til skud og boost, der sigter mod trådkorset.
+Touch players get a controls hint instead of the gamepad one.=Touch-spillere får et styringstip i stedet for gamepad-tippet.

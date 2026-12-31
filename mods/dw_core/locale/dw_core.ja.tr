@@ -62,3 +62,30 @@ Switch controls: fighter <-> submarine=操作の切り替え：戦闘機 <-> 潜
 SUBMARINE: left stick @= thrust/strafe, look @= heading, X @= up, O @= down. Tricks and boost are off.=潜水艦：左スティック @= 推進/横移動、視線 @= 針路、X @= 上昇、O @= 下降。トリックとブーストは無効です。
 FIGHTER: classic flight controls.=戦闘機：クラシックな飛行操作。
 CHECKPOINT @1/@2=チェックポイント @1/@2
+
+# Headlight
+Toggle the fighter's headlight=戦闘機のヘッドライトを切り替え
+Headlight on.=ヘッドライト オン。
+Headlight off.=ヘッドライト オフ。
+
+# Music
+Toggle island music=島の音楽を切り替え
+Music on.=音楽 オン。
+Music off.=音楽 オフ。
+SUBMARINE=潜水艦
+FIGHTER=戦闘機
+
+# Version
+Fixed a crash on Android right after spawning (Invalid vector coordinate y).=スポーン直後にAndroidでクラッシュする問題を修正しました（Invalid vector coordinate y）。
+Music: every island biome has its own theme, creatures have their own sounds.=音楽：島のバイオームごとに専用のテーマがあり、生き物にも固有の音があります。
+Shot and impact sounds that depend on the material you hit.=当たった素材によって変わる発射音と着弾音。
+Shots bore tunnels; a headlight lights them (/headlight).=弾はトンネルを掘り、ヘッドライトがそれを照らします（/headlight）。
+Bigger creatures, more of them, no longer flying through islands.=より大きな生き物が増え、島を突き抜けて飛ばなくなりました。
+R1/L1 (RB/LB, mouse wheel) switch fighter and submarine.=R1/L1（RB/LB、マウスホイール）で戦闘機と潜水艦を切り替えます。
+All changes: /version=すべての変更点：/version
+Show the game version and what changed=ゲームのバージョンと変更内容を表示
+
+# Touch
+Touch: left joystick @= thrust and bank, drag @= aim, dig button @= shoot (hold), place button @= boost, jump/sneak @= up/down, tap a hotbar slot @= fighter/submarine.=タッチ：左ジョイスティック @= 推進と傾き、ドラッグ @= 照準、掘るボタン @= 発射（長押し）、置くボタン @= ブースト、ジャンプ/スニーク @= 上昇/下降、ホットバーのスロットをタップ @= 戦闘機/潜水艦。
+Touchscreen: dedicated shoot and boost buttons that aim at the crosshair.=タッチ画面：照準に向けて撃つ専用の発射ボタンとブーストボタン。
+Touch players get a controls hint instead of the gamepad one.=タッチ操作のプレイヤーには、ゲームパッドのヒントの代わりに操作ヒントが表示されます。

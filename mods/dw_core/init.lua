@@ -38,6 +38,7 @@ doggiowars.const = {
 local MP = minetest.get_modpath("dw_core")
 
 -- Load modules in dependency order
+dofile(MP .. "/version.lua")    -- Verze + co je nového (chat po připojení, /version)
 dofile(MP .. "/nodes.lua")      -- Custom blocks (must be first for content IDs)
 dofile(MP .. "/biomes.lua")     -- Biome definitions
 dofile(MP .. "/mapgen.lua")     -- Island generator
@@ -46,8 +47,10 @@ dofile(MP .. "/hud.lua")        -- HUD (statbary, flash, race widgety)
 dofile(MP .. "/tricks.lua")     -- Vstupní komba a skriptované triky
 dofile(MP .. "/vehicle.lua")    -- Fighter plane entity
 dofile(MP .. "/weapons.lua")    -- Projectiles, explosions, damage
+dofile(MP .. "/headlight.lua")  -- Světlomet: kužel světla v tunelech
 dofile(MP .. "/rabbit.lua")     -- Zajíc — AI loď pro chrtí závod
 dofile(MP .. "/monsters.lua")   -- Dekorativní monstra (draci, velryba, ...)
+dofile(MP .. "/music.lua")      -- Témata ostrovů + smyčky bytostí
 dofile(MP .. "/map.lua")        -- Celoobrazovková mapa světa (Z / /map)
 dofile(MP .. "/race.lua")       -- Chrtí závod: trať, tunely, checkpointy
 dofile(MP .. "/sky.lua")        -- Sky, clouds, fog
@@ -57,14 +60,33 @@ dofile(MP .. "/sky.lua")        -- Sky, clouds, fog
 -- tady už nemusí být žádný zápis do hráčova configu. Zbývá jen připomenout
 -- DualShock, protože joystick_type je vlastnost hardwaru a uhodnout ho
 -- nejde (viz GAMEPAD.md).
-minetest.register_on_joinplayer(function(player)
+local S = minetest.get_translator("dw_core")
+
+local function controls_hint(name)
+    local info = minetest.get_player_window_information(name)
+    if info and info.touch_controls then
+        -- Dotyk: tlačítka střelby/boostu dává minetest.conf hry
+        -- (touch_interaction_style = buttons_crosshair)
+        minetest.chat_send_player(name, S("Touch: left joystick = thrust and bank, "
+            .. "drag = aim, dig button = shoot (hold), place button = boost, "
+            .. "jump/sneak = up/down, tap a hotbar slot = fighter/submarine."))
+        return
+    end
     -- has(), ne get() — get() vrací i enginový default ("auto"), takže by
     -- podmínka platila vždycky a hláška by nevyskočila nikdy
     local s = minetest.settings
     if s.has and s:has("joystick_type") then return end
-    minetest.chat_send_player(player:get_player_name(),
+    minetest.chat_send_player(name,
         S("Gamepad: PS4/PS5 DualShock needs Settings -> Controls -> Gamepads "
         .. "-> Joystick type = ps5. Xbox works on 'auto'. See GAMEPAD.md."))
+end
+
+minetest.register_on_joinplayer(function(player)
+    -- Okno klienta (a s ním touch_controls) chodí až chvíli po připojení
+    local name = player:get_player_name()
+    minetest.after(2, function()
+        if minetest.get_player_by_name(name) then controls_hint(name) end
+    end)
 end)
 
 minetest.log("action", "[doggiowars] Mod loaded successfully")
